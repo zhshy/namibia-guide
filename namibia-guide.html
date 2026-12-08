@@ -1,0 +1,1464 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>纳米比亚环线 ＋ 开普敦 · 11 日旅行手册（2027 春节）</title>
+<style>
+:root{
+  --ink:#0d3b40;
+  --time:#5f7d85;
+  --teal:#12657c;
+  --price:#8a6a3b;
+  --warn:#b23b3b;
+  --meta:#7a8a8d;
+  --mark:#f3ead6;
+  --paper:#f6f4ee;
+  --card:#fffdf8;
+  --line:rgba(13,59,64,.12);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--paper);color:#22322f;
+  font:16px/1.78 "PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  -webkit-font-smoothing:antialiased;overflow-wrap:break-word;
+}
+img{max-width:100%;display:block}
+a{color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(18,101,124,.34)}
+a:hover{border-bottom-color:var(--teal)}
+.wrap{max-width:744px;margin:0 auto;padding:0 18px}
+
+/* ---------- cover ---------- */
+.cover{margin:0 auto;max-width:744px;padding:22px 18px 6px}
+.cover-img{border-radius:16px;overflow:hidden;box-shadow:0 14px 34px rgba(13,59,64,.13)}
+.cover-img img{width:100%;height:262px;object-fit:cover}
+.eyebrow{margin:18px 0 6px;font-size:12px;letter-spacing:.18em;color:var(--meta);text-transform:uppercase}
+.cover h1{
+  margin:0;font-size:30px;line-height:1.28;font-weight:700;color:var(--ink);letter-spacing:-.01em;
+  font-family:"Songti SC","Noto Serif CJK SC",Georgia,serif;
+}
+.cover h1 span{display:block;font-size:24px;color:var(--teal);margin-top:2px}
+.lede{margin:12px 0 0;color:#3f5150;font-size:15px}
+.cover .chips{margin:16px 0 0}
+
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{
+  display:inline-block;font-size:12.5px;line-height:1;padding:7px 10px;border-radius:999px;
+  background:rgba(13,59,64,.055);color:#3c5251;border:1px solid rgba(13,59,64,.07);max-width:100%;
+}
+.chip.on{background:rgba(18,101,124,.10);color:var(--teal);border-color:rgba(18,101,124,.2)}
+
+/* ---------- nav ---------- */
+.nav{
+  position:sticky;top:0;z-index:40;margin:20px 0 0;background:rgba(246,244,238,.94);
+  backdrop-filter:saturate(160%) blur(8px);border-bottom:1px solid var(--line);
+}
+.nav-in{max-width:744px;margin:0 auto;padding:9px 14px;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+.nav-in::-webkit-scrollbar{display:none}
+.nav a{
+  flex:0 0 auto;font-size:13px;padding:7px 11px;border-radius:8px;color:#4a5c5b;border:none;
+  white-space:nowrap;
+}
+.nav a b{color:var(--meta);font-weight:600;font-size:11px;margin-right:4px}
+.nav a.active{background:rgba(18,101,124,.1);color:var(--teal)}
+.nav a.active b{color:var(--teal)}
+
+/* ---------- section ---------- */
+section{padding:40px 0 4px;scroll-margin-top:56px}
+.sec-h{display:flex;align-items:baseline;gap:10px;border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:20px}
+.sec-h .num{font-size:12px;letter-spacing:.14em;color:var(--meta);font-weight:600}
+.sec-h h2{
+  margin:0;font-size:21px;font-weight:700;color:var(--ink);letter-spacing:.01em;
+  font-family:"Songti SC","Noto Serif CJK SC",Georgia,serif;
+}
+.sec-h .en{margin-left:auto;font-size:11px;letter-spacing:.12em;color:var(--meta);text-transform:uppercase}
+.intro{color:#435553;font-size:15px;margin:0 0 20px}
+
+/* ---------- itinerary ---------- */
+.day{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:18px 18px 14px;margin:0 0 14px;
+}
+.day-h{display:flex;gap:12px;align-items:flex-start;margin-bottom:12px}
+.day-no{
+  flex:0 0 auto;font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--teal);
+  background:rgba(18,101,124,.09);border-radius:7px;padding:5px 7px;line-height:1;margin-top:3px;
+}
+.day-h h3{margin:0;font-size:17px;color:var(--ink);font-weight:700;line-height:1.45}
+.day-sub{margin:3px 0 0;font-size:12.5px;color:var(--meta)}
+.tl{list-style:none;margin:0;padding:0}
+.tl li{display:flex;gap:12px;padding:5px 0;border-top:1px solid rgba(13,59,64,.055)}
+.tl li:first-child{border-top:none}
+.tl .t{
+  flex:0 0 52px;font-size:12.5px;color:var(--time);font-variant-numeric:tabular-nums;
+  padding-top:2px;letter-spacing:.01em;
+}
+.tl .c{flex:1;min-width:0;font-size:14.5px;color:#2c3d3a}
+.tl .c b{color:var(--ink);font-weight:600}
+.tl .c em{font-style:normal;color:var(--meta);font-size:13px}
+.day-f{margin:12px 0 0;padding-top:11px;border-top:1px dashed rgba(13,59,64,.14);display:flex;flex-wrap:wrap;gap:7px}
+
+.note{
+  margin:10px 0 0;font-size:13.5px;color:#4c5f5d;background:rgba(13,59,64,.035);
+  border-left:2px solid rgba(18,101,124,.35);border-radius:0 8px 8px 0;padding:8px 11px;
+}
+.note b{color:var(--ink)}
+.warn{color:var(--warn)}
+.warnbox{
+  margin:10px 0 0;font-size:13.5px;color:var(--warn);background:rgba(178,59,59,.055);
+  border-left:2px solid rgba(178,59,59,.5);border-radius:0 8px 8px 0;padding:8px 11px;
+}
+mark{background:var(--mark);color:inherit;padding:0 3px;border-radius:3px}
+
+/* ---------- venue card ---------- */
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:16px 16px 15px;margin:0 0 14px;overflow:hidden;
+}
+.card .imgw{margin:-16px -16px 14px;background:rgba(13,59,64,.05)}
+.card-img{width:100%;height:172px;object-fit:cover;display:block}
+.card h3{margin:0;font-size:17px;color:var(--ink);font-weight:700;line-height:1.4}
+.card .loc{font-size:12.5px;color:var(--meta);margin:3px 0 8px}
+.card p{margin:0 0 8px;font-size:14.5px;color:#33443f}
+.card .meta{font-size:12.5px;color:var(--meta);margin:0 0 10px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:10px}
+.price{
+  font-size:13px;color:var(--price);background:rgba(138,106,59,.09);
+  border-radius:6px;padding:4px 8px;font-variant-numeric:tabular-nums;
+}
+.nav-btn{
+  font:inherit;font-size:12.5px;line-height:1.2;min-height:44px;min-width:64px;padding:11px 15px;border-radius:8px;
+  border:1px solid rgba(18,101,124,.32);background:rgba(18,101,124,.06);color:var(--teal);
+  cursor:pointer;
+}
+.nav-btn:active{background:rgba(18,101,124,.14)}
+.tag{font-size:11.5px;letter-spacing:.06em;color:var(--teal);background:rgba(18,101,124,.09);border-radius:5px;padding:3px 7px}
+
+/* ---------- sub head ---------- */
+.sub{margin:26px 0 12px;display:flex;align-items:center;gap:9px}
+.sub h3{margin:0;font-size:15px;color:var(--ink);letter-spacing:.02em}
+.sub .rule{flex:1;height:1px;background:var(--line)}
+
+/* ---------- shopping list ---------- */
+.plain{list-style:none;margin:0;padding:0}
+.plain li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:13px 15px;margin-bottom:10px;font-size:14.5px}
+.plain li b{color:var(--ink)}
+
+/* ---------- unscheduled ---------- */
+.un{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:14px 15px;margin-bottom:11px;transition:.18s}
+.un.sel{border-color:rgba(18,101,124,.55);background:rgba(18,101,124,.045)}
+.un label{display:flex;gap:10px;align-items:flex-start;cursor:pointer}
+.un input{margin:4px 0 0;width:19px;height:19px;accent-color:#12657c;flex:0 0 auto}
+.un .body{flex:1;min-width:0}
+.un h4{margin:0;font-size:15px;color:var(--ink);font-weight:700}
+.un .d{font-size:12.5px;color:var(--meta);margin:3px 0 6px}
+.un p{margin:0 0 6px;font-size:13.5px;color:#3a4b48}
+.gen{background:rgba(13,59,64,.045);border:1px solid var(--line);border-radius:13px;padding:15px;margin-top:16px}
+.gen textarea{
+  width:100%;min-height:170px;margin-top:9px;padding:11px;font:12.5px/1.7 ui-monospace,Menlo,Consolas,monospace;
+  color:#2b3b38;background:#fffdf8;border:1px solid rgba(13,59,64,.16);border-radius:9px;resize:vertical;
+}
+.gen .row{margin-top:9px}
+.copy{
+  font:inherit;font-size:13.5px;min-height:44px;padding:12px 18px;border-radius:8px;cursor:pointer;
+  border:1px solid var(--teal);background:var(--teal);color:#fff;
+}
+.copy.ghost{background:transparent;color:var(--teal)}
+
+footer{margin-top:44px;padding:22px 0 40px;border-top:1px solid var(--line);font-size:12px;color:var(--meta);line-height:1.9}
+
+@media (max-width:420px){
+  .cover h1{font-size:26px}
+  .cover-img img{height:200px}
+  .card-img{height:150px}
+  .tl .t{flex-basis:46px;font-size:12px}
+  .tl .c{font-size:14px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<div class="cover">
+  <div class="cover-img">
+    <img src="namibia-guide_files/hero-namibia.jpg" alt="纳米布沙漠日出时的沙丘与光影">
+  </div>
+  <p class="eyebrow">2027 春节 · 南部非洲 · 2 人</p>
+  <h1>纳米比亚环线<span>＋ 开普敦收尾</span></h1>
+  <p class="lede">
+    2/5 落地约堡直转温得和克，2/6 起自北向南走完沙海与海岸，2/11 从鲸湾港飞开普敦，
+    2/14 回约堡睡机场，2/15 09:50 起飞回京。全程 11 天 10 晚，包车，不赶路。
+  </p>
+  <div class="chips">
+    <span class="chip on">纳米比亚 6 晚</span>
+    <span class="chip on">开普敦 3 晚</span>
+    <span class="chip">约堡机场 1 晚</span>
+    <span class="chip">包车 1 段</span>
+    <span class="chip">内陆飞 2 段</span>
+    <span class="chip">5 次日出以外不起早</span>
+  </div>
+</div>
+
+<nav class="nav">
+  <div class="nav-in">
+    <a href="#itinerary"><b>01</b>行程</a>
+    <a href="#attractions"><b>02</b>景点</a>
+    <a href="#experiences"><b>03</b>体验</a>
+    <a href="#dining"><b>04</b>餐饮住宿</a>
+    <a href="#shopping"><b>05</b>购物</a>
+    <a href="#tips"><b>06</b>当地贴士</a>
+    <a href="#unscheduled"><b>07</b>未安排</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<section id="itinerary">
+  <div class="sec-h"><span class="num">01</span><h2>行程</h2><span class="en">Itinerary</span></div>
+
+  <p class="intro">
+    骨架：<b>温得和克 1 晚 → 塞斯瑞姆 2 晚 → 斯瓦科普蒙德 3 晚 → 飞开普敦 3 晚 → 约堡机场 1 晚</b>。
+    你没有走成一个闭环——从鲸湾港直接飞走，比折回温得和克省下 4.5 小时车程和一整晚住宿，这笔账是划算的；
+    真正的"环"在塞斯瑞姆到海岸那一段，来回不重路。每天只压一个主锚点，午后留空。
+  </p>
+
+  <article class="day">
+    <div class="day-h">
+      <span class="day-no">D1</span>
+      <div>
+        <h3>北京 → 约堡 → 温得和克</h3>
+        <p class="day-sub">2/4 深夜北京起飞 → 2/5 落地 · <b>除夕</b> · 全程最长的移动日</p>
+      </div>
+    </div>
+    <ul class="tl">
+      <li><span class="t">08:25 ·</span><div class="c">落地约堡 OR Tambo <b>B 航站楼</b>（国际到达），走 ETA 通道扫码过关</div></li>
+      <li><span class="t">09:00 ·</span><div class="c">取行李、入境、重新值机——同一座航站楼，不用转场 <em>（联程直挂则可免提行李）</em></div></li>
+      <li><span class="t">11:40 ·</span><div class="c"><b>SA074</b> 约堡 → 温得和克，1 小时 55 分</div></li>
+      <li><span class="t">13:35 ·</span><div class="c">落地 Hosea Kutako 国际机场，司机举牌接机</div></li>
+      <li><span class="t">14:30 ·</span><div class="c">入住市区酒店 <em>（机场到市区 45 km，35–45 分钟）</em></div></li>
+      <li><span class="t">15:00 ·</span><div class="c">洗澡、睡两小时。当地比北京晚 6 小时，这一觉决定明天状态</div></li>
+      <li><span class="t">17:30 ·</span><div class="c">市区步行：<b>Christuskirche 基督教堂</b> → 独立纪念博物馆外立面 → Tintenpalast 国会花园</div></li>
+      <li><span class="t">19:00 ·</span><div class="c">晚餐：Nelson Mandela 大道一带（除夕这顿吃正经的，店名见第 4 模块）</div></li>
+    </ul>
+    <p class="warnbox">
+      约堡转机只有 <b>3 小时 15 分</b>。前段若延误超过 1 小时，直接改签当天的 <b>4Z126 15:30</b> 或
+      <b>4Z128 17:35</b>，仍然当天进温得和克，不要硬等。
+    </p>
+    <div class="day-f">
+      <span class="chip">住宿：Independence 大道一带</span>
+      <span class="chip">车程 45 km</span>
+      <span class="chip">飞行 2h</span>
+    </div>
+  </article>
+
+  <article class="day">
+    <div class="day-h">
+      <span class="day-no">D2</span>
+      <div>
+        <h3>温得和克 → 塞斯瑞姆（纳米布沙漠门口）</h3>
+        <p class="day-sub">2/6 周六 · 大年初一 · 长途转场，下午就躺平</p>
+      </div>
+    </div>
+    <ul class="tl">
+      <li><span class="t">08:00 ·</span><div class="c">酒店早餐，慢慢吃</div></li>
+      <li><span class="t">09:00 ·</span><div class="c">出发。走 B1 南下 → Rehoboth → C24 西 → C14 南 → C19 西，<b>360 km</b></div></li>
+      <li><span class="t">10:00 ·</span><div class="c">Rehoboth 加油补水——这是最后一个像样的镇子，之后 270 km 是碎石路</div></li>
+      <li><span class="t">13:20 ·</span><div class="c">Solitaire 午餐（这条路的老规矩是吃苹果派，店名见第 4 模块）</div></li>
+      <li><span class="t">14:30 ·</span><div class="c">继续北上 C19，穿过 Naukluft 山影，最后 90 km 一路是沙丘边缘</div></li>
+      <li><span class="t">15:50 ·</span><div class="c">入住公园门外营地，泳池泡到日落</div></li>
+      <li><span class="t">20:30 ·</span><div class="c">早睡——明早 05:00 起，这是全程唯一值得早起的一天</div></li>
+    </ul>
+    <p class="note">
+      <b>为什么不进园：</b>塞斯瑞姆峡谷、Elim 沙丘都在园内，进一次就是 <b>N$280/人 + N$60/车</b>，按 24 小时计。
+      今天下午不进，把这张票留给明天，一次把沙丘、死谷、峡谷全部看完，省下两个人的一天门票。
+    </p>
+    <div class="day-f">
+      <span class="chip">住宿：公园门外 300 m–3 km 一带</span>
+      <span class="chip">车程 360 km / 约 4.5h</span>
+      <span class="chip">午餐：Solitaire 一带</span>
+    </div>
+  </article>
+
+  <article class="day">
+    <div class="day-h">
+      <span class="day-no">D3</span>
+      <div>
+        <h3>苏丝斯黎：抢在光线变硬之前进沙海</h3>
+        <p class="day-sub">2/7 周日 · 全程唯一 05:00 起床 · 下午回酒店补觉</p>
+      </div>
+    </div>
+    <ul class="tl">
+      <li><span class="t">05:00 ·</span><div class="c">起床。门外那家 lodge 的早餐 05:00 就开，吃完带一壶水</div></li>
+      <li><span class="t">05:50 ·</span><div class="c">到 Sesriem 外门排队。<b>外门日出才开</b>（2 月初约 06:15），几十辆车都在等这一分钟</div></li>
+      <li><span class="t">06:15 ·</span><div class="c">进园，60 km 柏油直插，<b>45 号沙丘</b>在 45 km 处（先不停，回程再说）</div></li>
+      <li><span class="t">07:10 ·</span><div class="c">2×4 停车场换 4×4 接驳进最后 5 km 软沙 <em>（约 N$200/人往返；包车若是 4×4 可直开）</em></div></li>
+      <li><span class="t">07:25 ·</span><div class="c"><b>死谷 Deadvlei</b> 徒步 1 km、20 分钟，无遮阴。900 年的枯树，光只对 40 分钟</div></li>
+      <li><span class="t">08:30 ·</span><div class="c">爬 <b>Big Daddy</b>（体力版，40 分钟上）或 <b>Big Mama</b>（轻松版，15 分钟）——二选一</div></li>
+      <li><span class="t">09:40 ·</span><div class="c">撤离。10 点后谷底可到 40 ℃，白黏土会把热从上下一起反射回来</div></li>
+      <li><span class="t">10:10 ·</span><div class="c">回程顺路登 <b>45 号沙丘</b>，15 分钟到脊线，拍一张标准像</div></li>
+      <li><span class="t">11:30 ·</span><div class="c">回 lodge 早午餐、午睡、泳池。这一段留白是刻意的</div></li>
+      <li><span class="t">16:30 ·</span><div class="c"><b>塞斯瑞姆峡谷</b>（园内 4.5 km，同一张门票覆盖），30–40 米深的切沟，傍晚侧光最好</div></li>
+      <li><span class="t">18:00 ·</span><div class="c">回 lodge 看日落，晚餐</div></li>
+    </ul>
+    <p class="note">
+      <b>住门外的代价：</b>比住门内晚 1 小时到死谷。若你是摄影优先，可把这两晚换成门内的
+      Dead Valley Lodge 或 Sossus Dune Lodge（内门比外门早开 1 小时），代价是房价翻好几倍——
+      这张单我放在第 4 模块，你自己判断值不值。
+    </p>
+    <div class="day-f">
+      <span class="chip">住宿：同前</span>
+      <span class="chip">门票 N$280/人 + N$60/车</span>
+      <span class="chip">车程 120 km 往返</span>
+    </div>
+  </article>
+
+  <article class="day">
+    <div class="day-h">
+      <span class="day-no">D4</span>
+      <div>
+        <h3>塞斯瑞姆 → 斯瓦科普蒙德</h3>
+        <p class="day-sub">2/8 周一 · 穿山出沙漠，一天里换三种地貌</p>
+      </div>
+    </div>
+    <ul class="tl">
+      <li><span class="t">08:00 ·</span><div class="c">早餐，收行李</div></li>
+      <li><span class="t">08:45 ·</span><div class="c">出发。C19 → Solitaire → C14 → <b>Gaub Pass / Kuiseb Pass</b> → B2，<b>350 km</b></div></li>
+      <li><span class="t">10:30 ·</span><div class="c">C14 上的<b>南回归线标志牌</b>，下车拍照 5 分钟</div></li>
+      <li><span class="t">12:00 ·</span><div class="c">Kuiseb 峡谷观景台，之后一路下坡进雾带</div></li>
+      <li><span class="t">13:00 ·</span><div class="c">鲸湾港午餐（泻湖一带，吃生蚝）</div></li>
+      <li><span class="t">14:30 ·</span><div class="c">北上 35 km 入住斯瓦科普蒙德</div></li>
+      <li><span class="t">16:30 ·</span><div class="c">老城步行：<b>Woermannhaus</b> → 老火车站 → <b>Jetty 栈桥</b>，德国殖民地骨架还在</div></li>
+      <li><span class="t">18:30 ·</span><div class="c">海边日落（2 月海岸常起雾，雾散的时候光很好）</div></li>
+    </ul>
+    <p class="note">
+      今天开始，包车可以放司机回去——斯瓦科普蒙德三天用不上车：镇子步行能走完，
+      两个团都含接送。这段拆开计价能省下约三天车费，具体谈法见第 6 模块。
+    </p>
+    <div class="day-f">
+      <span class="chip">住宿：Theo-Ben Gurirab 大道一带</span>
+      <span class="chip">车程 350 km / 约 4.5h</span>
+      <span class="chip">午餐：鲸湾港泻湖一带</span>
+    </div>
+  </article>
+
+  <article class="day">
+    <div class="day-h">
+      <span class="day-no">D5</span>
+      <div>
+        <h3>三明治湾：沙丘直接栽进大西洋</h3>
+        <p class="day-sub">2/9 周二 · 全天唯一硬项目 · 半天结束，下午空着</p>
+      </div>
+    </div>
+    <ul class="tl">
+      <li><span class="t">07:45 ·</span><div class="c">出发去鲸湾港 waterfront，35 km / 35 分钟</div></li>
+      <li><span class="t">08:30 ·</span><div class="c"><b>三明治湾 4×4 半日团</b>：泻湖火烈鸟 → 盐田 → Kuiseb 三角洲 → 海滩跑道 → 沙丘顶</div></li>
+      <li><span class="t">10:30 ·</span><div class="c">沙丘脊线上吃生蚝、喝气泡酒——这不是摆拍，是这条路线的传统节目</div></li>
+      <li><span class="t">12:30 ·</span><div class="c">回到 waterfront，鞋里倒出半斤沙</div></li>
+      <li><span class="t">13:00 ·</span><div class="c">午餐：鲸湾港泻湖一带</div></li>
+      <li><span class="t">14:30 ·</span><div class="c">回斯瓦科普蒙德，洗澡睡一觉</div></li>
+      <li><span class="t">17:00 ·</span><div class="c">自由活动：<b>Kristall Galerie</b> 水晶馆，或干脆在海边坐着</div></li>
+    </ul>
+    <p class="note">
+      海滩跑道只在<b>低潮前后</b>才存在，潮位不由人。订的时候直接问运营方"我们这天低潮几点、能不能跑海滩"；
+      跑不了也不亏——高处俯瞰泻湖 + 沙丘翻越才是主体，海滩只是加分项。
+    </p>
+    <div class="day-f">
+      <span class="chip">住宿：同前</span>
+      <span class="chip">团费 N$3,095/人</span>
+      <span class="chip">车程 70 km 往返</span>
+    </div>
+  </article>
+
+  <article class="day">
+    <div class="day-h">
+      <span class="day-no">D6</span>
+      <div>
+        <h3>斯瓦科普蒙德：全程唯一的空白日</h3>
+        <p class="day-sub">2/10 周三 · 没有必须完成的事 · 用来兜住前几天的天气风险</p>
+      </div>
+    </div>
+    <ul class="tl">
+      <li><span class="t">08:30 ·</span><div class="c">睡到自然醒，早餐吃到十点</div></li>
+      <li><span class="t">09:30 ·</span><div class="c"><b>沙漠小动物半日团</b>（约 3 小时，找变色龙、沙蛇、透明蝎）<em>——不想出门就跳过</em></div></li>
+      <li><span class="t">13:00 ·</span><div class="c">午餐：老城一带</div></li>
+      <li><span class="t">14:30 ·</span><div class="c">斯瓦科普蒙德博物馆 + 老建筑群，然后找家老咖啡馆吃一块黑森林 <em>（店名见第 4 模块）</em></div></li>
+      <li><span class="t">16:30 ·</span><div class="c">海滩或栈桥散步，看雾从海上来</div></li>
+      <li><span class="t">18:30 ·</span><div class="c">晚餐：栈桥海鲜（店名见第 4 模块）</div></li>
+    </ul>
+    <p class="note">
+      <b>这一天是故意空着的。</b>三明治湾可能因为潮位或雾改期，桌山可能因为大风停运——
+      行程里必须有一天不需要向任何人交代，否则一次改期就会连锁挤掉后面所有安排。
+    </p>
+    <div class="day-f">
+      <span class="chip">住宿：同前</span>
+      <span class="chip">步行即可</span>
+    </div>
+  </article>
+
+  <article class="day">
+    <div class="day-h">
+      <span class="day-no">D7</span>
+      <div>
+        <h3>斯瓦科普蒙德 → 鲸湾港 → 开普敦</h3>
+        <p class="day-sub">2/11 周四 · 上午还在非洲沙漠，晚饭在南半球最欧的城市</p>
+      </div>
+    </div>
+    <ul class="tl">
+      <li><span class="t">08:30 ·</span><div class="c">早餐，退房（行李全部上车，今天不再回酒店）</div></li>
+      <li><span class="t">09:30 ·</span><div class="c">南下 35 km 到鲸湾港</div></li>
+      <li><span class="t">10:00 ·</span><div class="c"><b>鲸湾泻湖</b>看火烈鸟 + 盐田，30–45 分钟，这是纳米比亚最容易被忽略的一幕</div></li>
+      <li><span class="t">11:30 ·</span><div class="c">到 Rooikop 机场（15 km），值机。小机场，12:50 前到就够</div></li>
+      <li><span class="t">13:50 ·</span><div class="c"><b>4Z342</b> 鲸湾港 → 开普敦，2 小时 05 分</div></li>
+      <li><span class="t">15:55 ·</span><div class="c">落地开普敦，接机进城 <em>（20 km / 25 分钟）</em></div></li>
+      <li><span class="t">17:00 ·</span><div class="c">入住 City Bowl 一带，放下包就去 <b>V&A Waterfront</b></div></li>
+      <li><span class="t">18:30 ·</span><div class="c">晚餐：V&A 码头一带，桌山就在背后</div></li>
+    </ul>
+    <div class="day-f">
+      <span class="chip">住宿：City Bowl / Buitengracht 一带</span>
+      <span class="chip">飞行 2h05</span>
+      <span class="chip">车程 50 km</span>
+    </div>
+  </article>
+
+  <article class="day">
+    <div class="day-h">
+      <span class="day-no">D8</span>
+      <div>
+        <h3>开普敦：先把桌山拿下</h3>
+        <p class="day-sub">2/12 周五 · 赌天气的一天，排在第一个晴天</p>
+      </div>
+    </div>
+    <ul class="tl">
+      <li><span class="t">07:20 ·</span><div class="c">出发去 Tafelberg 路缆车站</div></li>
+      <li><span class="t">07:30 ·</span><div class="c"><b>桌山缆车</b>首班（2–3 月首班 07:30），旋转车厢 5 分钟到 1,067 m</div></li>
+      <li><span class="t">08:00 ·</span><div class="c">山顶 Dassie / Agama 两条平缓环线，1.5–2 小时，看城市碗、罗本岛、十二门徒</div></li>
+      <li><span class="t">10:15 ·</span><div class="c">下山，进 <b>Bo-Kaap</b>：Wale 街的粉黄蓝房子</div></li>
+      <li><span class="t">12:30 ·</span><div class="c">午餐：Bo-Kaap 一带（开普马来菜，12:00 才开门）</div></li>
+      <li><span class="t">14:00 ·</span><div class="c">Company's Garden 树荫下走一圈，配一个博物馆：南非博物馆 或 第六区博物馆</div></li>
+      <li><span class="t">16:30 ·</span><div class="c">Signal Hill 看日落，或者回 V&A 坐码头边</div></li>
+    </ul>
+    <p class="warnbox">
+      桌山缆车<b>大风即停运</b>，南风一刮就是一整天。票是 7 天有效期——所以把它排在第一个上午，
+      后面 2/13、2/14 还有两次机会补。
+    </p>
+    <div class="day-f">
+      <span class="chip">住宿：同前</span>
+      <span class="chip">缆车 R475 往返（网购）</span>
+    </div>
+  </article>
+
+  <article class="day">
+    <div class="day-h">
+      <span class="day-no">D9</span>
+      <div>
+        <h3>开普半岛一日：从 False Bay 绕到 Atlantic</h3>
+        <p class="day-sub">2/13 周六 · 全程车最多的一天，200 km</p>
+      </div>
+    </div>
+    <ul class="tl">
+      <li><span class="t">08:00 ·</span><div class="c">出发往东南，Muizenberg 的彩色更衣房是第一个停车点</div></li>
+      <li><span class="t">09:30 ·</span><div class="c"><b>Kalk Bay 渔港</b>：看渔船卸货，喝一杯，海鲜摊 11 点后才热闹</div></li>
+      <li><span class="t">11:30 ·</span><div class="c"><b>Boulders Beach</b> 非洲企鹅（R282/人），木栈道下去，别越过绳索</div></li>
+      <li><span class="t">13:00 ·</span><div class="c">午餐：Simon's Town 一带</div></li>
+      <li><span class="t">14:30 ·</span><div class="c"><b>好望角 / 开普角</b>（R592/人）：老灯塔、缆车（另收费，可走上去）、两洋交界的浪</div></li>
+      <li><span class="t">16:30 ·</span><div class="c">回程走 <b>Chapman's Peak Drive</b>，悬崖公路，收费但值</div></li>
+      <li><span class="t">18:30 ·</span><div class="c">Camps Bay 日落，海边晚餐</div></li>
+    </ul>
+    <p class="note">
+      这一天全是国家公园门票，两人合计约 <b>R1,748</b>（Boulders + 好望角），现金和卡都收，
+      但队排得长，能提前在 SANParks 官网买就提前买。
+    </p>
+    <div class="day-f">
+      <span class="chip">住宿：同前</span>
+      <span class="chip">车程 200 km</span>
+      <span class="chip">门票 R874/人</span>
+    </div>
+  </article>
+
+  <article class="day">
+    <div class="day-h">
+      <span class="day-no">D10</span>
+      <div>
+        <h3>开普敦 → 约堡</h3>
+        <p class="day-sub">2/14 周日 · 上午酒庄，下午挪窝</p>
+      </div>
+    </div>
+    <ul class="tl">
+      <li><span class="t">08:00 ·</span><div class="c">早餐，退房（行李寄存前台）</div></li>
+      <li><span class="t">09:00 ·</span><div class="c"><b>大康斯坦夏</b>：1685 年的南非最老酒庄，Visitors Route 含 5 款酒 + 庄园博物馆 + 酒窖</div></li>
+      <li><span class="t">11:30 ·</span><div class="c">回市区午餐</div></li>
+      <li><span class="t">13:30 ·</span><div class="c">取行李去机场 <em>（20 km / 25 分钟）</em></div></li>
+      <li><span class="t">17:30 ·</span><div class="c">飞约堡，1 小时 55 分</div></li>
+      <li><span class="t">19:25 ·</span><div class="c">落地 JNB，<b>走连廊</b>直接进机场酒店，不用出航站楼</div></li>
+      <li><span class="t">20:00 ·</span><div class="c">酒店餐厅吃饭，收行李，早睡</div></li>
+    </ul>
+    <p class="note">
+      如果把 2/14 留给开普敦的晚餐（毕竟是情人节），可改订 20:00 后那班飞约堡，21:30 落地照样睡机场酒店——
+      代价是这一天在开普敦多待 3 小时，机场酒店那顿晚饭变成宵夜。
+    </p>
+    <div class="day-f">
+      <span class="chip">住宿：OR Tambo 机场内</span>
+      <span class="chip">飞行 1h55</span>
+    </div>
+  </article>
+
+  <article class="day">
+    <div class="day-h">
+      <span class="day-no">D11</span>
+      <div>
+        <h3>约堡 → 北京</h3>
+        <p class="day-sub">2/15 周一 · 09:50 起飞，2/16 08:45 落地</p>
+      </div>
+    </div>
+    <ul class="tl">
+      <li><span class="t">06:30 ·</span><div class="c">起床，酒店早餐（机场酒店一般 05:30 就开）</div></li>
+      <li><span class="t">07:30 ·</span><div class="c">退房，走连廊到航站楼，值机、退税（如有）</div></li>
+      <li><span class="t">09:50 ·</span><div class="c">起飞</div></li>
+      <li><span class="t">次日 08:45 ·</span><div class="c">落地北京</div></li>
+    </ul>
+    <p class="note">
+      前一晚住机场内就是为了这一小时：不用 05:00 从约堡市区出发，也不用赌 M1 高速早高峰。
+    </p>
+    <div class="day-f"><span class="chip">早餐：酒店内</span></div>
+  </article>
+</section>
+
+<section id="attractions">
+  <div class="sec-h"><span class="num">02</span><h2>景点</h2><span class="en">Attractions</span></div>
+  <p class="intro">
+    纳米比亚这一段的核心只有两件事：<b>沙丘</b>和<b>沙丘入海</b>。前者在塞斯瑞姆，后者在鲸湾港；
+    中间 350 km 的荒漠公路本身就是景点。开普敦反过来——看的是山、海、企鹅和一块被刷成糖果色的老街区。
+  </p>
+
+  <div class="sub"><h3>纳米比亚 · 沙海与海岸</h3><div class="rule"></div></div>
+
+  <article class="card">
+    <div class="imgw"><img class="card-img" src="namibia-guide_files/deadvlei.jpg" alt="死谷白色黏土盆地里的枯树与红色沙丘" loading="lazy"></div>
+    <h3>死谷 · Deadvlei</h3>
+    <p class="loc">纳米布-瑙克鲁夫特国家公园｜塞斯瑞姆园内 65 km</p>
+    <p>白色黏土盆地里的 900 年枯树，纳米比亚所有明信片的原点。</p>
+    <p class="meta">开放 日出—日落（随园门）｜建议 1.5–2 小时｜最佳 日出后 40 分钟内</p>
+    <div class="row">
+      <a href="https://www.google.com/maps/search/?api=1&query=Deadvlei%20Sossusvlei%20Namibia" target="_blank" rel="noopener">Google 地图</a>
+      <button class="nav-btn" onclick="openVenueNav('Deadvlei',-24.7597,15.2921,'https://www.google.com/maps/search/?api=1&query=Deadvlei%20Sossusvlei%20Namibia')">导航</button>
+      <span class="price">N$280/人 + N$60/车（24h）</span>
+    </div>
+    <p style="margin-top:10px">从停车场徒步约 1 km，20 分钟，全程无遮阴。枯树<b>禁止触碰</b>，罚款很重。
+      包车若是 4×4 可自行开完最后 5 km 软沙；否则在 2×4 停车场换接驳车，约 N$200/人往返。</p>
+  </article>
+
+  <article class="card">
+    <div class="imgw"><img class="card-img" src="namibia-guide_files/dune45.jpg" alt="纳米布沙漠红色沙丘的日出光影" loading="lazy"></div>
+    <h3>45 号沙丘 · Dune 45</h3>
+    <p class="loc">塞斯瑞姆园内 45 km 处，公路边上</p>
+    <p>路边停车就能爬的一座大沙丘，脊线一眼看到顶——"纳米布"这三个字最省力的样子。</p>
+    <p class="meta">建议 30 分钟｜最佳 日出或日落｜含在上述门票内</p>
+    <div class="row">
+      <a href="https://www.google.com/maps/search/?api=1&query=Dune%2045%20Sossusvlei" target="_blank" rel="noopener">Google 地图</a>
+      <button class="nav-btn" onclick="openVenueNav('Dune 45',-24.7217,15.3067,'https://www.google.com/maps/search/?api=1&query=Dune%2045%20Sossusvlei')">导航</button>
+    </div>
+    <p style="margin-top:10px">走背风面上去省一半力，脊线上走最陡也最出片。10 点以后沙子烫脚，别穿薄底鞋。</p>
+  </article>
+
+  <article class="card">
+    <div class="imgw"><img class="card-img" src="namibia-guide_files/sesriem-canyon.jpg" alt="沙漠中的岩石峡谷" loading="lazy"></div>
+    <h3>塞斯瑞姆峡谷 · Sesriem Canyon</h3>
+    <p class="loc">塞斯瑞姆园内 4.5 km</p>
+    <p>Tsauchab 河切出来的 30 米石槽，走到底能看见只剩一潭的水。</p>
+    <p class="meta">建议 40 分钟｜最佳 16:30 之后｜含在上述门票内</p>
+    <div class="row">
+      <a href="https://www.google.com/maps/search/?api=1&query=Sesriem%20Canyon%20Namibia" target="_blank" rel="noopener">Google 地图</a>
+      <button class="nav-btn" onclick="openVenueNav('Sesriem Canyon',-24.5069,15.7878,'https://www.google.com/maps/search/?api=1&query=Sesriem%20Canyon%20Namibia')">导航</button>
+    </div>
+    <p style="margin-top:10px">下沟的台阶有点陡，穿抓地的鞋。下午侧光把岩壁的层理照出来，比正午好看十倍。</p>
+  </article>
+
+  <article class="card">
+    <div class="imgw"><img class="card-img" src="namibia-guide_files/sandwich-harbour.jpg" alt="纳米比亚海岸线上沙丘与海洋相接" loading="lazy"></div>
+    <h3>三明治湾 · Sandwich Harbour</h3>
+    <p class="loc">鲸湾港以南 50 km，纳米布-瑙克鲁夫特园内</p>
+    <p>百米高的沙丘直接插进大西洋，沙、海、泻湖能挤进同一张照片。</p>
+    <p class="meta">半日团 08:30–12:30｜建议 4 小时｜受潮位与天气限制</p>
+    <div class="row">
+      <a href="https://www.google.com/maps/search/?api=1&query=Sandwich%20Harbour%20Namibia" target="_blank" rel="noopener">Google 地图</a>
+      <button class="nav-btn" onclick="openVenueNav('Sandwich Harbour',-23.3667,14.4667,'https://www.google.com/maps/search/?api=1&query=Sandwich%20Harbour%20Namibia')">导航</button>
+      <span class="price">N$3,095/人</span>
+    </div>
+    <p style="margin-top:10px">沙丘区是特许经营区，<b>只能跟持牌 4×4 团</b>，自驾进去会被拦。海滩跑道只在低潮前后存在，
+      跑不了就改走高处俯瞰——不缩水，只是换了机位。途中会停泻湖看火烈鸟、穿盐田、
+      过 Kuiseb 三角洲，回程从沙丘脊线上翻回来，那一段是全天的尖叫点。</p>
+  </article>
+
+  <article class="card">
+    <div class="imgw"><img class="card-img" src="namibia-guide_files/walvis-flamingo.jpg" alt="鲸湾泻湖边成群的粉色火烈鸟" loading="lazy"></div>
+    <h3>鲸湾泻湖 · Walvis Bay Lagoon</h3>
+    <p class="loc">鲸湾港 waterfront 沿岸（Esplanade 一带）</p>
+    <p>拉姆萨尔湿地里的火烈鸟群，背后的盐田把水面染成粉白。</p>
+    <p class="meta">全天开放｜建议 30–45 分钟｜最佳 清晨或傍晚</p>
+    <div class="row">
+      <a href="https://www.google.com/maps/search/?api=1&query=Walvis%20Bay%20Lagoon%20flamingos" target="_blank" rel="noopener">Google 地图</a>
+      <button class="nav-btn" onclick="openVenueNav('Walvis Bay Lagoon',-22.9575,14.5053,'https://www.google.com/maps/search/?api=1&query=Walvis%20Bay%20Lagoon%20flamingos')">导航</button>
+      <span class="price">免费</span>
+    </div>
+    <p style="margin-top:10px">2/11 去机场路上顺路停，行李留车上、车停路边即可。带个望远镜，鸟离岸有几十米。</p>
+  </article>
+
+  <article class="card">
+    <div class="imgw"><img class="card-img" src="namibia-guide_files/pelican-seals.jpg" alt="礁石上成群的开普海狗" loading="lazy"></div>
+    <h3>鹈鹕角 · Pelican Point</h3>
+    <p class="loc">鲸湾港以西 35 km 的沙嘴</p>
+    <p>上万头开普海狗摊在沙嘴上，划艇下去它们会主动围过来。</p>
+    <p class="meta">只能跟团或四驱进入｜建议 3.5 小时｜旱季（2 月）数量最集中</p>
+    <div class="row">
+      <a href="https://www.google.com/maps/search/?api=1&query=Pelican%20Point%20Walvis%20Bay" target="_blank" rel="noopener">Google 地图</a>
+      <button class="nav-btn" onclick="openVenueNav('Pelican Point',-22.8889,14.4353,'https://www.google.com/maps/search/?api=1&query=Pelican%20Point%20Walvis%20Bay')">导航</button>
+    </div>
+    <p style="margin-top:10px">沙嘴没有正式道路，普通车开不进去。皮划艇与双体船都从这里出发，看海狗之外还能碰上海豚。</p>
+  </article>
+
+  <article class="card">
+    <div class="imgw"><img class="card-img" src="namibia-guide_files/swakopmund.jpg" alt="斯瓦科普蒙德海滨与殖民地建筑" loading="lazy"></div>
+    <h3>斯瓦科普蒙德老城 · Swakopmund</h3>
+    <p class="loc">市中心，步行可覆盖</p>
+    <p>1900 年代德国殖民地的骨架还在：半木结构、老火车站、伸进海里的栈桥。</p>
+    <p class="meta">步行 2 小时｜最佳 16:00 之后（雾散）</p>
+    <div class="row">
+      <a href="https://www.google.com/maps/search/?api=1&query=Woermannhaus%20Swakopmund" target="_blank" rel="noopener">Google 地图</a>
+      <button class="nav-btn" onclick="openVenueNav('Woermannhaus Swakopmund',-22.6789,14.5286,'https://www.google.com/maps/search/?api=1&query=Woermannhaus%20Swakopmund')">导航</button>
+      <span class="price">免费</span>
+    </div>
+    <p style="margin-top:10px">Woermannhaus、Hohenzollern 大楼、老火车站、栈桥四处连起来走一圈刚好两小时，
+      中途在 Café Anton 坐下吃块蛋糕——这是本地人一百年的习惯。</p>
+  </article>
+
+  <article class="card">
+    <div class="imgw"><img class="card-img" src="namibia-guide_files/windhoek.jpg" alt="温得和克市中心与基督教堂鸟瞰" loading="lazy"></div>
+    <h3>基督教堂 · Christuskirche</h3>
+    <p class="loc">温得和克市中心，Fidel Castro 街</p>
+    <p>1910 年落成的德式福音教堂，独立之后仍然立在城市正中。</p>
+    <p class="meta">外观全天｜建议 30 分钟（配合周边一起走）</p>
+    <div class="row">
+      <a href="https://www.google.com/maps/search/?api=1&query=Christuskirche%20Windhoek" target="_blank" rel="noopener">Google 地图</a>
+      <button class="nav-btn" onclick="openVenueNav('Christuskirche Windhoek',-22.5675,17.0870,'https://www.google.com/maps/search/?api=1&query=Christuskirche%20Windhoek')">导航</button>
+      <span class="price">免费</span>
+    </div>
+    <p style="margin-top:10px">对面就是独立纪念博物馆（北朝鲜援建的那栋塔楼）和 Tintenpalast 国会花园，
+      傍晚从酒店走过来四十分钟能全部走完，适合落地当天倒时差。</p>
+  </article>
+
+  <article class="card">
+    <div class="imgw"><img class="card-img" src="namibia-guide_files/spitzkoppe.jpg" alt="荒漠中的花岗岩尖峰群" loading="lazy"></div>
+    <h3>斯皮茨科佩 · Spitzkoppe<span class="tag" style="margin-left:8px">小众</span></h3>
+    <p class="loc">斯瓦科普蒙德以东 120 km</p>
+    <p>荒漠平原上凭空立起的花岗岩尖峰（海拔近 1,800 米、相对高差约 700 米），山脚有布须曼人岩画。</p>
+    <p class="meta">建议 半天｜最佳 日落前后｜单程约 2 小时</p>
+    <div class="row">
+      <a href="https://www.google.com/maps/search/?api=1&query=Spitzkoppe%20Namibia" target="_blank" rel="noopener">Google 地图</a>
+      <button class="nav-btn" onclick="openVenueNav('Spitzkoppe',-21.8425,15.1944,'https://www.google.com/maps/search/?api=1&query=Spitzkoppe%20Namibia')">导航</button>
+    </div>
+    <p style="margin-top:10px">这次<b>没有排进去</b>——从斯瓦科普蒙德单程 2 小时，塞进 6 天会挤掉海岸的半天。
+      写在这里是因为它是这条线上最值得"下次专门去"的地方，适合配达马拉兰一起走。</p>
+  </article>
+
+  <div class="sub"><h3>开普敦 · 山、海与一条彩色街</h3><div class="rule"></div></div>
+
+  <article class="card">
+    <div class="imgw"><img class="card-img" src="namibia-guide_files/table-mountain.jpg" alt="桌山与缆车" loading="lazy"></div>
+    <h3>桌山 · Table Mountain</h3>
+    <p class="loc">Tafelberg 路缆车站（Lower Cable Station）</p>
+    <p>一座山顶被削平的山，站上去能一次看完城市碗、两片海和罗本岛。</p>
+    <p class="meta">2–3 月 07:30 首班 / 19:00 末班上行｜建议 2.5 小时｜大风即停运</p>
+    <div class="row">
+      <a href="https://www.google.com/maps/search/?api=1&query=Table%20Mountain%20Aerial%20Cableway" target="_blank" rel="noopener">Google 地图</a>
+      <button class="nav-btn" onclick="openVenueNav('Table Mountain Aerial Cableway',-33.9480,18.4029,'https://www.google.com/maps/search/?api=1&query=Table%20Mountain%20Aerial%20Cableway')">导航</button>
+      <span class="price">R475 往返（网购）/ R530 现场</span>
+    </div>
+    <p style="margin-top:10px">旋转车厢 5 分钟到 1,067 m。山顶有 Dassie 与 Agama 两条平缓环线，各 20–40 分钟。
+      票 7 天有效，所以停运那天不用慌，换一天再来。山顶比山下低 5–8 ℃，带件外套。</p>
+  </article>
+
+  <article class="card">
+    <div class="imgw"><img class="card-img" src="namibia-guide_files/bokaap.jpg" alt="波卡普彩色房屋街道" loading="lazy"></div>
+    <h3>波卡普 · Bo-Kaap</h3>
+    <p class="loc">Wale 街 / Dorp 街一带，市中心山坡上</p>
+    <p>开普马来人的老街区，房子被刷成粉黄蓝绿，是城里最上镜的一块。</p>
+    <p class="meta">全天｜建议 1 小时｜最佳 08:00–10:00 或 16:00 后</p>
+    <div class="row">
+      <a href="https://www.google.com/maps/search/?api=1&query=Bo-Kaap%20Cape%20Town" target="_blank" rel="noopener">Google 地图</a>
+      <button class="nav-btn" onclick="openVenueNav('Bo-Kaap Cape Town',-33.9208,18.4148,'https://www.google.com/maps/search/?api=1&query=Bo-Kaap%20Cape%20Town')">导航</button>
+      <span class="price">免费</span>
+    </div>
+    <p style="margin-top:10px">这是住人的社区，不是布景。拍人家门前先问一声，别堵门、别爬台阶。
+      坡很陡，穿平底鞋；正午顶光会把颜色拍平。</p>
+  </article>
+
+  <article class="card">
+    <div class="imgw"><img class="card-img" src="namibia-guide_files/cape-point.jpg" alt="开普角悬崖与海洋" loading="lazy"></div>
+    <h3>好望角 / 开普角 · Cape of Good Hope</h3>
+    <p class="loc">开普半岛最南端，Cape Point 自然保护区</p>
+    <p>老灯塔立在 249 米悬崖上，脚下是两股洋流撞出来的白浪。</p>
+    <p class="meta">约 06:00–18:00（旺季）｜建议 2 小时</p>
+    <div class="row">
+      <a href="https://www.google.com/maps/search/?api=1&query=Cape%20Point%20Nature%20Reserve" target="_blank" rel="noopener">Google 地图</a>
+      <button class="nav-btn" onclick="openVenueNav('Cape Point Nature Reserve',-34.3568,18.4969,'https://www.google.com/maps/search/?api=1&query=Cape%20Point%20Nature%20Reserve')">导航</button>
+      <span class="price">R592/人</span>
+    </div>
+    <p style="margin-top:10px">园区很大，顺序别搞反：先开到 Cape Point 灯塔看两洋，再回 Cape of Good Hope 的木牌坊拍照。
+      灯塔有缆车（另收费），走路上去 15 分钟也不难。风大，帽子拿稳。</p>
+  </article>
+
+  <article class="card">
+    <div class="imgw"><img class="card-img" src="namibia-guide_files/boulders-penguins.jpg" alt="博尔德斯海滩的非洲企鹅" loading="lazy"></div>
+    <h3>博尔德斯海滩企鹅 · Boulders Beach</h3>
+    <p class="loc">Simon's Town，开普半岛东侧</p>
+    <p>2,000 多只非洲企鹅在居民区的沙滩上过日子，木栈道从它们中间穿过。</p>
+    <p class="meta">约 08:00–18:30｜建议 1 小时</p>
+    <div class="row">
+      <a href="https://www.google.com/maps/search/?api=1&query=Boulders%20Beach%20Penguin%20Colony" target="_blank" rel="noopener">Google 地图</a>
+      <button class="nav-btn" onclick="openVenueNav('Boulders Beach Penguin Colony',-34.1975,18.4514,'https://www.google.com/maps/search/?api=1&query=Boulders%20Beach%20Penguin%20Colony')">导航</button>
+      <span class="price">R282/人</span>
+    </div>
+    <p style="margin-top:10px">别下到沙滩靠近，企鹅会咬人。Boulders 有三个入口，主入口旅行团最多，
+      从 Seaforth 那边进人少一半。</p>
+  </article>
+
+  <article class="card">
+    <div class="imgw"><img class="card-img" src="namibia-guide_files/constantia.jpg" alt="大康斯坦夏酒庄的Cape Dutch式庄园与葡萄园" loading="lazy"></div>
+    <h3>大康斯坦夏 · Groot Constantia</h3>
+    <p class="loc">Groot Constantia 路，Constantia 谷</p>
+    <p>1685 年开垦的南非最老酒庄，Cape Dutch 山墙配一整片葡萄园。</p>
+    <p class="meta">09:00–17:00｜建议 2 小时｜品鉴 R140 起</p>
+    <div class="row">
+      <a href="https://www.google.com/maps/search/?api=1&query=Groot%20Constantia%20Wine%20Estate" target="_blank" rel="noopener">Google 地图</a>
+      <button class="nav-btn" onclick="openVenueNav('Groot Constantia',-33.9836,18.4300,'https://www.google.com/maps/search/?api=1&query=Groot%20Constantia%20Wine%20Estate')">导航</button>
+    </div>
+    <p style="margin-top:10px">Visitors Route 含 5 款酒、庄园博物馆和酒窖，第一次来选这条最省心；
+      想吃正经午饭就订 Jonkershuis，老橡树底下那排桌子。离市区只有 20 分钟，适合最后半天。</p>
+  </article>
+
+  <article class="card">
+    <div class="imgw"><img class="card-img" src="namibia-guide_files/va-waterfront.jpg" alt="开普敦V&A码头与桌山背景" loading="lazy"></div>
+    <h3>V&amp;A Waterfront</h3>
+    <p class="loc">桌山湾码头区，市中心步行 15 分钟</p>
+    <p>全非洲访客最多的码头：白天是商场，晚上是桌山背景下一整排餐厅。</p>
+    <p class="meta">商铺约 09:00–21:00｜建议 2 小时｜免费</p>
+    <div class="row">
+      <a href="https://www.google.com/maps/search/?api=1&query=V%26A%20Waterfront%20Cape%20Town" target="_blank" rel="noopener">Google 地图</a>
+      <button class="nav-btn" onclick="openVenueNav('V&A Waterfront Cape Town',-33.9036,18.4206,'https://www.google.com/maps/search/?api=1&query=V%26A%20Waterfront%20Cape%20Town')">导航</button>
+      <span class="price">免费</span>
+    </div>
+    <p style="margin-top:10px">落地当晚和最后一天都会经过这里。摩天轮、Zeitz MOCAA 当代美术馆（谷仓改的）都在同一片，
+      治安是开普敦最好的区域之一，晚上十点也敢走。</p>
+  </article>
+</section>
+
+<section id="experiences">
+  <div class="sec-h"><span class="num">03</span><h2>体验</h2><span class="en">Experiences</span></div>
+  <p class="intro">
+    选的标准只有一条：<b>离开这片地理就做不了</b>。所以没有民俗歌舞、没有手工艺课、没有"当地人家访"——
+    那些在别处也能凑出来。留下的是沙、海、动物和一张能看见银河的天。
+  </p>
+
+  <article class="card">
+    <div class="imgw"><img class="card-img" src="namibia-guide_files/kayak-seals.jpg" alt="海面上划皮划艇" loading="lazy"></div>
+    <h3>和开普海狗一起划艇 · Pelican Point Kayaking</h3>
+    <p class="loc">鲸湾港 · 鹈鹕角沙嘴</p>
+    <p>不用经验，两人一艇，划进上万头海狗的领地——它们会围着船打转、跃出水面。</p>
+    <p class="meta">约 3.5 小时｜清晨出发｜需预约，看当天海况</p>
+    <div class="row">
+      <a href="https://www.google.com/maps/search/?api=1&query=Pelican%20Point%20Kayaking%20Walvis%20Bay" target="_blank" rel="noopener">Google 地图</a>
+      <button class="nav-btn" onclick="openVenueNav('Pelican Point Walvis Bay',-22.8889,14.4353,'https://www.google.com/maps/search/?api=1&query=Pelican%20Point%20Kayaking%20Walvis%20Bay')">导航</button>
+    </div>
+    <p style="margin-top:10px">怕水或不想湿身就换双体船（见下一条）。这条排在 D6 或 D10 的空档，和 2/9 的三明治湾不撞。</p>
+  </article>
+
+  <article class="card">
+    <h3>双体船出海 · Walvis Bay Catamaran</h3>
+    <p class="loc">鲸湾港 waterfront 出发</p>
+    <p>3.5 小时开到鹈鹕角灯塔，海狗跳上船尾的平台，回程生蚝配气泡酒。</p>
+    <p class="meta">约 3.5 小时｜上午班为主｜全年可订</p>
+    <div class="row">
+      <a href="https://www.google.com/maps/search/?api=1&query=Walvis%20Bay%20catamaran%20cruise" target="_blank" rel="noopener">Google 地图</a>
+      <button class="nav-btn" onclick="openVenueNav('Walvis Bay Waterfront',-22.9575,14.5053,'https://www.google.com/maps/search/?api=1&query=Walvis%20Bay%20waterfront')">导航</button>
+      <span class="price">约 US$81 起/人</span>
+    </div>
+    <p style="margin-top:10px">海豚基本每天都有，7–11 月有鲸。风大时船晃，晕船的提前吃药。</p>
+  </article>
+
+  <article class="card">
+    <h3>沙漠小动物半日 · Living Desert Tour</h3>
+    <p class="loc">斯瓦科普蒙德出发，进周边的沙丘与砾漠</p>
+    <p>向导能从沙里挖出变色龙、透明蝎、沙蛇——一片看着什么都没有的沙地，两小时后你会不敢下脚。</p>
+    <p class="meta">约 3 小时｜上午 08:30 出发｜需预约</p>
+    <div class="row">
+      <a href="https://www.google.com/maps/search/?api=1&query=Living%20Desert%20Tour%20Swakopmund" target="_blank" rel="noopener">Google 地图</a>
+      <button class="nav-btn" onclick="openVenueNav('Swakopmund',-22.6792,14.5272,'https://www.google.com/maps/search/?api=1&query=Living%20Desert%20Tour%20Swakopmund')">导航</button>
+    </div>
+    <p style="margin-top:10px">这条是 D6 的主选，也是整段行程里最"轻"的一个项目：不用体力，不用早起太多，
+      适合在连续几天赶路之后。不想出门就砍掉，D6 本来就是留白的。</p>
+  </article>
+
+  <article class="card">
+    <h3>苏丝斯黎热气球 · Namib Sky Balloon Safaris</h3>
+    <p class="loc">塞斯瑞姆附近升空，飘过沙丘海</p>
+    <p>日出时升空一小时，落在沙丘之间的空地上，摆开桌子吃香槟早餐。</p>
+    <p class="meta">约 4 小时（含接送）｜日出班｜须提前订，看风</p>
+    <div class="row">
+      <a href="https://www.google.com/maps/search/?api=1&query=Namib%20Sky%20Balloon%20Safaris%20Sossusvlei" target="_blank" rel="noopener">Google 地图</a>
+      <button class="nav-btn" onclick="openVenueNav('Namib Sky Balloon Safaris',-24.5000,15.8000,'https://www.google.com/maps/search/?api=1&query=Namib%20Sky%20Balloon%20Safaris')">导航</button>
+    </div>
+    <p style="margin-top:10px"><b>没有排进行程</b>：它要占掉 D3 的整个清晨，和死谷抢同一段最好的光。
+      二选一的话我还是选地上——死谷的枯树是独一份，热气球别处也有。价格直接向运营方询（按人头 + 接送）。</p>
+  </article>
+
+  <article class="card">
+    <h3>开普马来菜烹饪课 · Bo-Kaap</h3>
+    <p class="loc">开普敦 Bo-Kaap 街区内的家庭厨房</p>
+    <p>跟着本地主妇做 bobotie、koesister、samoosa，做完就在她家餐桌上吃掉。</p>
+    <p class="meta">约 3–4 小时｜含市场采买与午餐｜需提前订</p>
+    <div class="row">
+      <a href="https://www.google.com/maps/search/?api=1&query=Cape%20Malay%20cooking%20class%20Bo-Kaap" target="_blank" rel="noopener">Google 地图</a>
+      <button class="nav-btn" onclick="openVenueNav('Bo-Kaap Cape Town',-33.9208,18.4148,'https://www.google.com/maps/search/?api=1&query=Cape%20Malay%20cooking%20class%20Bo-Kaap')">导航</button>
+    </div>
+    <p style="margin-top:10px">开普敦唯一一个"能带走"的东西：回国以后你还做得出那锅咖喱。
+      如果 D8 下午不想逛博物馆，就用这个换掉。</p>
+  </article>
+
+  <article class="card">
+    <h3>南半球星空 · 塞斯瑞姆的夜</h3>
+    <p class="loc">塞斯瑞姆营地外，或纳米布兰暗夜保护区</p>
+    <p>没有光污染、没有云、南十字和银河横在头顶——2 月的雨后空气尤其干净。</p>
+    <p class="meta">日落后 1 小时最佳｜免费｜需手电（红光）</p>
+    <div class="row">
+      <a href="https://www.google.com/maps/search/?api=1&query=NamibRand%20Nature%20Reserve" target="_blank" rel="noopener">Google 地图</a>
+      <button class="nav-btn" onclick="openVenueNav('Sesriem Namibia',-24.4867,15.8019,'https://www.google.com/maps/search/?api=1&query=Sesriem%20Namibia')">导航</button>
+    </div>
+    <p style="margin-top:10px">2 月是雨季，云会来；所以这一条只能"碰"，不能"排"。带个能手动曝光的三脚架，
+      手机也能拍出银河——营地晚上 22:00 后基本全黑，走路当心豺狗翻垃圾。</p>
+  </article>
+</section>
+
+<section id="dining">
+  <div class="sec-h"><span class="num">04</span><h2>餐饮住宿</h2><span class="en">Dining &amp; Lodging</span></div>
+  <p class="intro">
+    纳米比亚的吃很朴素：烤肉、海鲜、德式面包，加一条荒漠公路上的苹果派。开普敦则是非洲最像欧洲的餐桌。
+    这里只写两类店——<b>路边非吃不可的小东西</b>，和<b>值得为它改一段路线的一顿</b>。
+    <br><span style="font-size:13px;color:var(--meta)">评分来源：纳米比亚与开普敦均用 Google 评分（少数小店样本少，另标平台）。两家 4.1–4.3 分的店我特意留着，理由写在卡片里——分数低多半是因为"吵、慢、游客多"，不是菜不行。</span>
+  </p>
+
+  <div class="sub"><h3>当地小吃 / 街头小吃</h3><div class="rule"></div></div>
+
+  <article class="card">
+    <h3>Solitaire 苹果派</h3>
+    <p class="loc">Moose McGregor's Desert Bakery｜Solitaire，C14 与 C19 路口</p>
+    <p>荒漠公路的中点站，苹果派配黑咖啡是三十年不变的规定动作。</p>
+    <p class="meta">Google 评分｜约 07:00–18:00（以现场为准）</p>
+    <div class="row">
+      <a href="https://www.google.com/maps/search/?api=1&query=Solitaire%20Namibia%20bakery" target="_blank" rel="noopener">Google 地图</a>
+      <button class="nav-btn" onclick="openVenueNav('Solitaire Namibia',-23.8847,15.7992,'https://www.google.com/maps/search/?api=1&query=Solitaire%20Namibia')">导航</button>
+      <span class="price">N$35–55/块</span>
+    </div>
+    <p style="margin-top:10px">院子里那堆报废老爷车是拍照点。这里也是塞斯瑞姆之前最后一个加油站，
+      不管油箱还剩多少都加满——再往前 90 km 没有油。</p>
+  </article>
+
+  <article class="card">
+    <h3>Kapana · 露天烤牛肉</h3>
+    <p class="loc">Katutura，Single Quarters 市集｜温得和克</p>
+    <p>铁板上现烤的牛肉粒，撒盐和辣椒粉，用纸包着吃，一手油。</p>
+    <p class="meta">Google 评分｜下午到傍晚最热闹｜现金</p>
+    <div class="row">
+      <a href="https://www.google.com/maps/search/?api=1&query=Single%20Quarters%20Katutura%20Windhoek" target="_blank" rel="noopener">Google 地图</a>
+      <button class="nav-btn" onclick="openVenueNav('Single Quarters Katutura',-22.5300,17.0500,'https://www.google.com/maps/search/?api=1&query=Single%20Quarters%20Katutura%20Windhoek')">导航</button>
+      <span class="price">N$10–20/份</span>
+    </div>
+    <p style="margin-top:10px">这是温得和克真正的市井，不是景区。没有菜单、没有座位、没有英文招牌，
+      比手画脚点单就行。想拍照先问一声，别对着人猛按快门；不想跑这一趟就直接跳过，不影响主线。</p>
+  </article>
+
+  <article class="card">
+    <h3>纳米比亚生蚝</h3>
+    <p class="loc">The Raft｜鲸湾港 Esplanade 滨水区</p>
+    <p>Erongo 冷水蚝，个头不大、海水味重，挤半个柠檬就够。</p>
+    <p class="meta">Google 评分（当前分值未核实）｜约 11:00–22:00</p>
+    <div class="row">
+      <a href="https://www.google.com/maps/search/?api=1&query=The%20Raft%20Walvis%20Bay" target="_blank" rel="noopener">Google 地图</a>
+      <button class="nav-btn" onclick="openVenueNav('The Raft Walvis Bay',-22.9558,14.5047,'https://www.google.com/maps/search/?api=1&query=The%20Raft%20Walvis%20Bay')">导航</button>
+      <span class="price">半打约 N$120–180</span>
+    </div>
+    <p style="margin-top:10px">落地窗对着泻湖，火烈鸟就在外面。D4 与 D5 的午饭都在这一带解决最顺路。
+      顺带一句：纳米比亚的生蚝便宜到不合理，别在温得和克点，来海边吃。</p>
+  </article>
+
+  <article class="card">
+    <h3>Kalky's 炸鱼薯条</h3>
+    <p class="loc">Kalk Bay 渔港内｜开普敦 False Bay 一侧</p>
+    <p>渔港边自己端盘子的炸鱼薯条，hake 现炸，薯条粗得像手指。</p>
+    <p class="meta">Tripadvisor 4.1（656 条）｜约 11:00–19:00｜<b class="warn">只收现金</b></p>
+    <div class="row">
+      <a href="https://www.google.com/maps/search/?api=1&query=Kalky%27s%20Kalk%20Bay%20Harbour" target="_blank" rel="noopener">Google 地图</a>
+      <button class="nav-btn" onclick="openVenueNav(&quot;Kalky's Kalk Bay&quot;,-34.1278,18.4494,'https://www.google.com/maps/search/?api=1&query=Kalky%27s%20Kalk%20Bay')">导航</button>
+      <span class="price">R90–155/份</span>
+    </div>
+    <p style="margin-top:10px">店里有一台 ATM（单次最多取 R500），但排队最长的时候也在这台机器前面。
+      先在柜台点单拿号，再去码头边找张桌子——海狗会趴在浮桥上等你的鱼骨头。</p>
+  </article>
+
+  <div class="sub"><h3>值得专程去</h3><div class="rule"></div></div>
+
+  <article class="card">
+    <h3>Joe's Beerhouse</h3>
+    <p class="loc">160 Nelson Mandela Ave｜温得和克</p>
+    <p><b>Google 4.4（6,900+ 条）</b>｜人均 N$350–550｜12:00 至深夜</p>
+    <div class="row">
+      <a href="https://www.google.com/maps/search/?api=1&query=Joe%27s%20Beerhouse%20Windhoek" target="_blank" rel="noopener">Google 地图</a>
+      <button class="nav-btn" onclick="openVenueNav(&quot;Joe's Beerhouse&quot;,-22.5648,17.0803,'https://www.google.com/maps/search/?api=1&query=Joe%27s%20Beerhouse%20Windhoek')">导航</button>
+    </div>
+    <p style="margin-top:10px"><b>招牌：</b>野味拼盘（kudu、oryx、zebra）、Eisbein 猪肘、Malva Pudding。
+      <b>为什么值得：</b>纳米比亚唯一"必须去一次"的餐桌，整栋房子是用旧农具、车牌和马车轮堆出来的疯屋子，
+      分量大到两个人点一份拼盘就够。除夕那顿就安排在这——落地第一晚，热肉配冰啤酒，时差都能压下去。
+      周五晚上吵，想安静就订院子里的桌。</p>
+  </article>
+
+  <article class="card">
+    <h3>The Tug</h3>
+    <p class="loc">A. Schad Promenade, Molen Rd｜斯瓦科普蒙德栈桥区</p>
+    <p><b>Google 4.5（4,000 条）</b>｜人均 N$400–650｜12:00–22:00</p>
+    <div class="row">
+      <a href="https://www.google.com/maps/search/?api=1&query=The%20Tug%20Restaurant%20Swakopmund" target="_blank" rel="noopener">Google 地图</a>
+      <button class="nav-btn" onclick="openVenueNav('The Tug Restaurant',-22.6776,14.5228,'https://www.google.com/maps/search/?api=1&query=The%20Tug%20Restaurant%20Swakopmund')">导航</button>
+    </div>
+    <p style="margin-top:10px"><b>招牌：</b>当日 kabeljou、海鲜拼盘、生蚝。<b>为什么值得：</b>餐厅本身就是一条旧拖船改造的，
+      整面落地玻璃对着防波堤，日落那半小时是橘色的。纳米比亚海岸常起雾——雾起来反而更像北欧，
+      不亏。订 18:30 那档，别赶末班。</p>
+  </article>
+
+  <article class="card">
+    <h3>Kücki's Pub</h3>
+    <p class="loc">Tobias Hainyeko 街｜斯瓦科普蒙德老城</p>
+    <p><b>Google 4.3（740 条）</b>｜人均 N$250–400｜17:00–24:00（只做晚市）</p>
+    <div class="row">
+      <a href="https://www.google.com/maps/search/?api=1&query=K%C3%BCcki%27s%20Pub%20Swakopmund" target="_blank" rel="noopener">Google 地图</a>
+      <button class="nav-btn" onclick="openVenueNav(&quot;Kücki's Pub&quot;,-22.6796,14.5271,'https://www.google.com/maps/search/?api=1&query=K%C3%BCcki%27s%20Pub%20Swakopmund')">导航</button>
+    </div>
+    <p style="margin-top:10px"><b>招牌：</b>德国猪肘、炸鱼、本地 Draft。<b>为什么 4.3 分也留着：</b>它扣分的地方是"吵、上菜慢、桌子挤"，
+      而这三样恰恰是它还是个真酒馆的证据——墙上挂满渔船和沉船的照片，本地人下班真的来这儿。
+      D6 那顿如果不吃海鲜，就来这。</p>
+  </article>
+
+  <article class="card">
+    <h3>Biesmiellah</h3>
+    <p class="loc">2 Wale St &amp; Pentz St, Bo-Kaap｜开普敦</p>
+    <p><b>Google / Tripadvisor 4.1</b>｜人均 R150–250｜12:00–22:00｜清真</p>
+    <div class="row">
+      <a href="https://www.google.com/maps/search/?api=1&query=Biesmiellah%20Bo-Kaap%20Cape%20Town" target="_blank" rel="noopener">Google 地图</a>
+      <button class="nav-btn" onclick="openVenueNav('Biesmiellah',-33.9208,18.4148,'https://www.google.com/maps/search/?api=1&query=Biesmiellah%20Bo-Kaap')">导航</button>
+    </div>
+    <p style="margin-top:10px"><b>招牌：</b>羊肉咖喱配 roti、tomato bredie、samoosa、chai。
+      <b>为什么 4.1 分也留着：</b>开普马来菜是这座城市真正的本地菜，而这家从 1970 年代一直开在同一个街角，
+      装潢朴素、没有摆盘，扣分全在"慢"和"旧"。从靠窗的桌子望出去就是桌山——这个组合在开普敦找不出第二家。</p>
+  </article>
+
+  <article class="card">
+    <h3>Belthazar</h3>
+    <p class="loc">Victoria Wharf, V&amp;A Waterfront｜开普敦</p>
+    <p><b>Tripadvisor 4.3（4,800+ 条）</b>｜人均 R400–700｜12:00–23:00</p>
+    <div class="row">
+      <a href="https://www.google.com/maps/search/?api=1&query=Belthazar%20Restaurant%20V%26A%20Waterfront" target="_blank" rel="noopener">Google 地图</a>
+      <button class="nav-btn" onclick="openVenueNav('Belthazar Restaurant',-33.9030,18.4197,'https://www.google.com/maps/search/?api=1&query=Belthazar%20Restaurant%20V%26A%20Waterfront')">导航</button>
+    </div>
+    <p style="margin-top:10px"><b>招牌：</b>干式熟成牛排、按杯点的南非酒单（300 多款）。<b>为什么值得：</b>酒单比菜单厚，
+      可以把斯泰伦博斯、斯沃特兰、康斯坦夏一次喝个遍而不用开车。落地第一晚或最后一晚都合适，
+      不用穿正装，码头边，桌山就在窗外。</p>
+  </article>
+
+  <div class="sub"><h3>住宿推荐</h3><div class="rule"></div></div>
+  <p style="font-size:13.5px;color:var(--meta);margin:-4px 0 14px">
+    五处落脚，正好对应行程的五段。价格是 2026 年 12 月查询的参考值，标注「估算」的是区间判断、不是报价；
+    2 月落在春节窗口，热门营地会提前满，<b>塞斯瑞姆和斯瓦科普蒙德的房建议先订</b>。
+  </p>
+
+  <article class="card">
+    <h3>Avani Windhoek Hotel &amp; Casino</h3>
+    <p class="loc">129 Independence Ave（Gustav Voigts 中心）｜温得和克</p>
+    <p class="meta">Google 4.5（2,425 条）｜参考价 ≈¥1,180/晚｜入住 14:00</p>
+    <div class="row">
+      <a href="https://www.google.com/maps/search/?api=1&query=Avani%20Windhoek%20Hotel" target="_blank" rel="noopener">Google 地图</a>
+      <button class="nav-btn" onclick="openVenueNav('Avani Windhoek Hotel',-22.5691,17.0842,'https://www.google.com/maps/search/?api=1&query=Avani%20Windhoek%20Hotel')">导航</button>
+    </div>
+    <p style="margin-top:10px"><b>为什么住这：</b>落地第一晚只需要三件事——能立刻入住、能洗澡、走两步有饭吃。
+      它在城市正中，屋顶餐厅 Stratos 能看全城，去机场 35 分钟。D1 傍晚那条步行线从门口开始。</p>
+  </article>
+
+  <article class="card">
+    <h3>Sossusvlei Lodge</h3>
+    <p class="loc">公园大门旁（Sesriem 门外 300 m）｜塞斯瑞姆</p>
+    <p class="meta">Trip.com 8.8 / Kayak 8.7｜约 US$260 起（≈¥1,850，含早晚两餐）</p>
+    <div class="row">
+      <a href="https://www.google.com/maps/search/?api=1&query=Sossusvlei%20Lodge%20Sesriem" target="_blank" rel="noopener">Google 地图</a>
+      <button class="nav-btn" onclick="openVenueNav('Sossusvlei Lodge',-24.4844,15.8055,'https://www.google.com/maps/search/?api=1&query=Sossusvlei%20Lodge%20Sesriem')">导航</button>
+    </div>
+    <p style="margin-top:10px"><b>为什么住这：</b>只因为一件事——<b>早餐 05:00 开</b>。D3 那个清晨你 05:50 就得到门口排队，
+      住这儿能多睡 20 分钟、吃口热的再走；住 30 km 外就全没了。房间一般，位置无可替代。</p>
+  </article>
+
+  <article class="card">
+    <h3>Desert Quiver Camp<span class="tag" style="margin-left:8px">备选·省钱</span></h3>
+    <p class="loc">D826 路旁，距大门 3 分钟车程｜塞斯瑞姆</p>
+    <p class="meta">Trip.com 9.2（1,800+ 条）｜约 US$110–176（≈¥800–1,280，不含餐）</p>
+    <div class="row">
+      <a href="https://www.google.com/maps/search/?api=1&query=Desert%20Quiver%20Camp%20Sesriem" target="_blank" rel="noopener">Google 地图</a>
+      <button class="nav-btn" onclick="openVenueNav('Desert Quiver Camp',-24.4936,15.8092,'https://www.google.com/maps/search/?api=1&query=Desert%20Quiver%20Camp%20Sesriem')">导航</button>
+    </div>
+    <p style="margin-top:10px"><b>为什么列它：</b>评分最高、价格一半，独栋石屋带烧烤台和泳池。代价是<b>自助式</b>——
+      早饭晚饭要走到隔壁 Sossusvlei Lodge 吃（3 分钟车程，没有接驳）。两个人两晚能省约 ¥2,000。</p>
+  </article>
+
+  <article class="card">
+    <h3>Dead Valley Lodge<span class="tag" style="margin-left:8px">升级选项</span></h3>
+    <p class="loc">公园内门之内｜塞斯瑞姆</p>
+    <p class="meta">Kayak 8.3（400+ 条）｜约 US$730/晚（≈¥5,200）</p>
+    <div class="row">
+      <a href="https://www.google.com/maps/search/?api=1&query=Dead%20Valley%20Lodge%20Sesriem" target="_blank" rel="noopener">Google 地图</a>
+      <button class="nav-btn" onclick="openVenueNav('Dead Valley Lodge',-24.4875,15.7942,'https://www.google.com/maps/search/?api=1&query=Dead%20Valley%20Lodge%20Sesriem')">导航</button>
+    </div>
+    <p style="margin-top:10px"><b>为什么单列：</b>它是全公园只有三处能享受"<b>内门早开一小时</b>"的住处之一
+      （另两处是 Sossus Dune Lodge 和园内营地）。多花约 ¥7,000（两人两晚），换死谷最好的 1 小时光。
+      摄影优先就值，纯看景就不值——这句话我写在这，你自己判断。</p>
+  </article>
+
+  <article class="card">
+    <h3>The Delight Swakopmund</h3>
+    <p class="loc">Theo-Ben Gurirab 大道｜斯瓦科普蒙德</p>
+    <p class="meta">Google 4.6（967 条）｜约 US$200–260/晚（≈¥1,450–1,900）</p>
+    <div class="row">
+      <a href="https://www.google.com/maps/search/?api=1&query=The%20Delight%20Hotel%20Swakopmund" target="_blank" rel="noopener">Google 地图</a>
+      <button class="nav-btn" onclick="openVenueNav('The Delight Swakopmund',-22.6771,14.5290,'https://www.google.com/maps/search/?api=1&query=The%20Delight%20Hotel%20Swakopmund')">导航</button>
+    </div>
+    <p style="margin-top:10px"><b>为什么住这：</b>走到海边 8 分钟、走到老城 10 分钟，D4–D6 三天基本不用车。
+      评分 4.6 建立在 967 条评论上，不是刷出来的。备选是 <b>Hansa Hotel</b>（Booking 9.0 / 465 条，
+      1905 年殖民地老楼，约 US$130）——想住"旧"就选它。</p>
+  </article>
+
+  <article class="card">
+    <h3>SunSquare Cape Town City Bowl</h3>
+    <p class="loc">23 Buitengracht St｜开普敦 City Bowl</p>
+    <p class="meta">8.6（4,684 条，多平台聚合）｜旺季约 ¥1,000–1,500（估算）</p>
+    <div class="row">
+      <a href="https://www.google.com/maps/search/?api=1&query=SunSquare%20Cape%20Town%20City%20Bowl" target="_blank" rel="noopener">Google 地图</a>
+      <button class="nav-btn" onclick="openVenueNav('SunSquare Cape Town City Bowl',-33.9218,18.4187,'https://www.google.com/maps/search/?api=1&query=SunSquare%20Cape%20Town%20City%20Bowl')">导航</button>
+    </div>
+    <p style="margin-top:10px"><b>为什么住这：</b>Bree 街步行 5 分钟（开普敦吃饭最密的一条街），去桌山缆车站 15 分钟、
+      去 V&amp;A 10 分钟，屋顶有天台泳池和 360° 酒吧。开普敦三天要跑半岛和酒庄，住城中心比住海边省两趟车。</p>
+  </article>
+
+  <article class="card">
+    <h3>InterContinental Johannesburg O.R. Tambo</h3>
+    <p class="loc">OR Tambo 航站楼到达层，连廊直通</p>
+    <p class="meta">4.7（200+ 条聚合）｜约 ¥1,300–1,800（估算）</p>
+    <div class="row">
+      <a href="https://www.google.com/maps/search/?api=1&query=InterContinental%20Johannesburg%20OR%20Tambo" target="_blank" rel="noopener">Google 地图</a>
+      <button class="nav-btn" onclick="openVenueNav('InterContinental OR Tambo',-26.1359,28.2403,'https://www.google.com/maps/search/?api=1&query=InterContinental%20Johannesburg%20OR%20Tambo')">导航</button>
+    </div>
+    <p style="margin-top:10px"><b>为什么住这：</b>D11 是 09:50 的国际航班，从约堡市区过来要赌早高峰。这家的连廊走 5 分钟就到值机岛，
+      等于把出门时间从 05:00 推到 07:30。行李多、又只有一晚，这钱花得最有效率。</p>
+  </article>
+</section>
+
+<section id="shopping">
+  <div class="sec-h"><span class="num">05</span><h2>购物</h2><span class="en">Shopping</span></div>
+  <p class="intro">
+    纳米比亚值得买的都不贵：手工、石头、肉干。开普敦值得买的只有一样——酒。
+    别在机场买，市里便宜三成。
+  </p>
+
+  <article class="card">
+    <h3>Namibia Craft Centre</h3>
+    <p class="loc">Old Breweries Complex, 40 Tal St｜温得和克</p>
+    <p>两层楼的手工艺合作社集合，从 San 族岩画复制品到 Herero 布偶都有。</p>
+    <p class="meta">约 09:00–18:00｜可刷卡｜D1 傍晚顺路</p>
+    <div class="row">
+      <a href="https://www.google.com/maps/search/?api=1&query=Namibia%20Craft%20Centre%20Windhoek" target="_blank" rel="noopener">Google 地图</a>
+      <button class="nav-btn" onclick="openVenueNav('Namibia Craft Centre',-22.5643,17.0836,'https://www.google.com/maps/search/?api=1&query=Namibia%20Craft%20Centre%20Windhoek')">导航</button>
+    </div>
+    <p style="margin-top:10px">二楼的东西比一楼好，价格也实。买木雕、编织篮、珠串，认准有合作社标签的摊位。</p>
+  </article>
+
+  <article class="card">
+    <h3>斯瓦科普蒙德的水晶与宝石</h3>
+    <p class="loc">Kristall Galerie 一带｜市中心 Tobias Hainyeko 街</p>
+    <p>纳米比亚出萤石、紫晶、碧玺，馆里那块世界最大的水晶簇是免费的。</p>
+    <p class="meta">约 09:00–17:00｜可刷卡｜D5 或 D6 下午</p>
+    <div class="row">
+      <a href="https://www.google.com/maps/search/?api=1&query=Kristall%20Galerie%20Swakopmund" target="_blank" rel="noopener">Google 地图</a>
+      <button class="nav-btn" onclick="openVenueNav('Kristall Galerie',-22.6794,14.5283,'https://www.google.com/maps/search/?api=1&query=Kristall%20Galerie%20Swakopmund')">导航</button>
+    </div>
+    <p style="margin-top:10px">小件（未镶嵌的原石、小雕刻）几十到几百 N$，好带；大件别买，托运是灾难。</p>
+  </article>
+
+  <article class="card">
+    <h3>The Watershed · V&amp;A Waterfront</h3>
+    <p class="loc">V&amp;A Waterfront 市场馆｜开普敦</p>
+    <p>一百多个本地设计师与手工艺摊位，是开普敦唯一"不无聊"的纪念品集中地。</p>
+    <p class="meta">约 09:00–21:00｜可刷卡｜D7 晚上或 D14 上午</p>
+    <div class="row">
+      <a href="https://www.google.com/maps/search/?api=1&query=The%20Watershed%20V%26A%20Waterfront" target="_blank" rel="noopener">Google 地图</a>
+      <button class="nav-btn" onclick="openVenueNav('The Watershed V&A Waterfront',-33.9046,18.4197,'https://www.google.com/maps/search/?api=1&query=The%20Watershed%20V%26A%20Waterfront')">导航</button>
+    </div>
+    <p style="margin-top:10px">比隔壁 Victoria Wharf 有意思得多——那边是连锁品牌，这边是人在摊位后面做东西。</p>
+  </article>
+
+  <div class="sub"><h3>伴手礼清单</h3><div class="rule"></div></div>
+  <ul class="plain">
+    <li><b>Rooibos 茶</b>｜超市（Spar / Pick n Pay）买盒装，比机场便宜一半；一盒 40 袋约 R60。轻、不占地方，最划算的一样。</li>
+    <li><b>开普葡萄酒</b>｜酒庄现场买或超市买，R80–250/瓶。注意：<b>中国入境免税额度是 1.5 L（约两瓶）</b>，超量要申报；玻璃瓶必须托运，用衣服裹三层。</li>
+    <li><b>纳米比亚水晶 / 萤石小件</b>｜斯瓦科普蒙德。挑没镶嵌的原石，几十到几百 N$，放随身包里不占重量。</li>
+    <li><b>Biltong 牛肉干 · 只能当场吃</b>｜好吃，但<b>带不回中国</b>——肉类制品属于禁止入境物品，机场查到会没收。在纳米比亚的路上吃完它，别放进托运行李。</li>
+  </ul>
+</section>
+
+<section id="tips">
+  <div class="sec-h"><span class="num">06</span><h2>当地贴士</h2><span class="en">Local Tips</span></div>
+  <p class="intro">这一节按"会让你误机、误事、误钱"的顺序排，不是按重要性排。</p>
+
+  <article class="card">
+    <h3>签证：两个都要办，缺一不可</h3>
+    <p class="meta">南非 ETA｜纳米比亚 Holiday Visa｜均需提前在线申请</p>
+    <p><b>南非</b>：中国普通护照需要签证，但已可以在南非内政部 <a href="https://eta.dha.gov.za" target="_blank" rel="noopener">eta.dha.gov.za</a> 在线申请
+      <b>ETA 电子旅行授权</b>——上传护照资料页、手机实时自拍采集人脸、在线缴费，多数 24 小时内出结果，
+      多次入境、单次停留最长 90 天。只能从约堡、开普敦、兰塞利亚、德班四个机场入境，正好覆盖你的行程。</p>
+    <p><b>纳米比亚</b>：中国大陆普通护照<b>不在落地签名单</b>，必须提前在纳米比亚内政部系统申请
+      <b>Holiday Visa</b>，费用 N$1,600，全年累计停留上限 90 天。获批后要<b>下载并打印</b>正式签证，
+      只带审批邮件到机场是进不去的。</p>
+    <p class="warnbox">
+      南非这个不能省：你回程 2/11 要<b>从开普敦入境玩三天</b>，不是纯过境，所以必须持有效签证或 ETA。
+      两国的护照有效期都按"行程结束后至少 6 个月"备着，纳米比亚另要求 3 页空白签证页。
+    </p>
+    <p style="font-size:13px;color:var(--meta);margin-top:10px">
+      政策在 2025–2026 年改动过好几轮（纳米比亚 2025-04 起对多国取消落地签，南非 2026-08 才全面上线 ETA）。
+      <b>出发前 60 天再核对一次官方网站</b>，不要照抄本文。
+    </p>
+  </article>
+
+  <article class="card">
+    <h3>航班与转机：3 小时 15 分，够但没余量</h3>
+    <p>JNB 08:25 落地、11:40 起飞去温得和克，中间 3 小时 15 分。同航站楼、无需转场，正常够用；
+      但约堡入境排队偶尔会到 45 分钟。当天备选：<b>4Z126 15:30</b>、<b>4Z128 17:35</b>，都还能当天进城。</p>
+    <p>回程 2/14 从开普敦飞约堡，选 17:30 左右那班，2 小时以上缓冲；2/15 09:50 的国际航班，
+      <b>07:50 前到航站楼</b>——住机场内就是为了这个。</p>
+  </article>
+
+  <article class="card">
+    <h3>天气：2 月是雨季，但你走的这段是例外</h3>
+    <p>2 月确实是纳米比亚全年最湿的月份，但雨集中在北部。<b>你这条南线是全国最少雨的一段</b>：
+      纳米布年降水只有约 100 mm，斯瓦科普蒙德和鲸湾港基本不下雨，只起雾。真正要防的是<b>热</b>和<b>午后雷阵雨</b>。</p>
+    <p class="meta">
+      苏丝斯黎 白天 34–38 ℃、谷底可到 40 ℃，清晨 18–22 ℃｜温得和克 29–32 ℃，80–110 mm 雨，多在午后
+      ｜斯瓦科普蒙德 20–25 ℃，清晨 15–18 ℃，常有雾｜开普敦 干燥，20–28 ℃
+    </p>
+    <p><b>穿：</b>白天短袖 + 防晒（UV 极强），清晨和海边要抓绒或薄羽绒——斯瓦科普蒙德早上起雾时只有 15 ℃。
+      鞋带两双：一双能进沙的凉鞋，一双走路的。</p>
+  </article>
+
+  <article class="card">
+    <h3>钱：N$ 和 R 是一回事</h3>
+    <p>纳米比亚元（N$）与南非兰特（R）<b>1:1 挂钩、两国通用</b>，不用换两次钱。城市里刷卡畅通，
+      但<b>公园门票、加油、小费、路边摊要现金</b>。建议带 2,000–3,000 N$ 零钞（100/50 面额最实用）。
+      开普敦几乎全刷卡，例外是 Kalky's 这种老摊子。</p>
+    <p>加油是有人服务的，别自己下车抢油枪；给小费 N$5–10 就行。</p>
+  </article>
+
+  <article class="card">
+    <h3>包车：按段拆，不要按天全包</h3>
+    <p>整段 6 天全包会浪费——斯瓦科普蒙德那三天你根本用不上车（镇子步行、两个团都含接送）。
+      拆成三段最省：</p>
+    <p><b>①</b> 2/5 机场接机 + 市区（半天）｜<b>②</b> 2/6–2/8 温得和克 → 塞斯瑞姆 → 斯瓦科普蒙德（3 天）｜
+      <b>③</b> 2/11 斯瓦科普蒙德 → 鲸湾港 → 送机（半天）。</p>
+    <p class="meta">报价里必须问清五件事：含不含油、含不含司机食宿、含不含公园门票、超时怎么算、车是 4×4 还是 SUV（最后 5 km 软沙只有 4×4 能自己开）。</p>
+    <p style="font-size:13.5px;color:var(--meta)">参考量级：市区日租司机兼向导 N$2,200–2,800/天；
+      多日越野含车含油按天另议，上面三段合起来大致 N$20,000–30,000（<b>估算</b>，需实际询价）。</p>
+  </article>
+
+  <article class="card">
+    <h3>健康：这条线不用吃抗疟药</h3>
+    <p>温得和克—纳米布—海岸都不在疟疾风险区，<b>不需要预防用药</b>；只有北部（埃托沙、赞比西）才要。
+      要带的是三样：高倍防晒、润唇膏、晕车药（碎石路 + 沙丘翻越，比想象中颠）。</p>
+    <p>每天喝水 2–3 L。沙漠里嘴唇干裂是中招信号，不是小事。</p>
+  </article>
+
+  <article class="card">
+    <h3>安全：两件事记牢</h3>
+    <p><b>纳米比亚</b>：<b class="warn">不要夜间开公路</b>——野生动物上路是这里最常见的事故。温得和克市区晚上别步行，叫车。</p>
+    <p><b>开普敦</b>：City Bowl、V&amp;A、Bo-Kaap 白天都安全；晚上避开火车站周边和 Salt River，别把包放副驾驶座上。
+      车里等人的时候锁门。</p>
+  </article>
+
+  <article class="card">
+    <h3>插头、信号、小费</h3>
+    <p><b>插头</b>：南非与纳米比亚都是 M 型（三根大圆脚），220 V，国内插头插不进去，必须带转换头——带一个多孔插排最省事。</p>
+    <p><b>信号</b>：机场买本地 SIM（MTC 或 TN Mobile），或提前买覆盖纳米比亚的 eSIM。塞斯瑞姆只有 lodge 有 wifi，
+      沙漠里信号时断时续，重要的事在温得和克做完。</p>
+    <p><b>小费</b>：向导 N$100–200/人/天；lodge 员工 N$50–150/人/晚（有公共小费箱）；餐厅 10%；加油站 N$5–10。现金。</p>
+  </article>
+
+  <article class="card">
+    <h3>假期与订房时机</h3>
+    <p>纳米比亚与南非<b>2 月都没有公共假期</b>，本地不会额外拥挤。但 2/6 是<b>春节初一</b>——
+      整段行程落在中国的春节窗口里，中国出发的机票和开普敦的酒店会先紧起来。
+      塞斯瑞姆床位本来就少（一个公园大门就那几家），<b>营地和大门边的 lodge 优先订</b>，机票次之，其余最后。</p>
+  </article>
+</section>
+
+<section id="unscheduled">
+  <div class="sec-h"><span class="num">07</span><h2>未安排的景点清单</h2><span class="en">Unscheduled</span></div>
+  <p class="intro">
+    下面这些都在当天动线 <b>30 km 以内</b>，有真东西，但没排进去——每张卡都写了"为什么没排"。
+    勾选你想要的，点底部按钮，页面会生成一段可以直接粘贴给任何 AI 的调整请求，让它把这几处塞回去重排。
+  </p>
+
+  <div class="un">
+    <label>
+      <input type="checkbox" data-name="Elim 沙丘 Elim Dune" data-dist="距 D3 塞斯瑞姆锚点约 10 km（园内）" data-time="45 分钟" data-map="https://www.google.com/maps/search/?api=1&query=Elim%20Dune%20Sesriem">
+      <div class="body">
+        <h4>Elim 沙丘 · Elim Dune</h4>
+        <p class="d">距 D3 锚点约 10 km｜建议 45 分钟｜日出或日落</p>
+        <p>离大门最近的沙丘，脊线平缓、人比 45 号沙丘少一半，是"没有力气也想去踩一脚沙"的替代品。</p>
+        <p style="font-size:12.5px;color:var(--meta)">未排原因：2/7 从死谷回来已经 11:30，下午留给了峡谷和休息；2/6 下午没有门票。</p>
+      </div>
+    </label>
+  </div>
+
+  <div class="un">
+    <label>
+      <input type="checkbox" data-name="月亮地貌与百岁兰 Moon Landscape / Welwitschia Drive" data-dist="距 D6 斯瓦科普蒙德锚点约 35 km" data-time="3 小时（自驾四驱）" data-map="https://www.google.com/maps/search/?api=1&query=Moon%20Landscape%20Swakopmund">
+      <div class="body">
+        <h4>月亮地貌 · Moon Landscape &amp; 百岁兰</h4>
+        <p class="d">距 D6 锚点约 35 km｜建议 3 小时｜需四驱进 Swakop 河谷</p>
+        <p>Swakop 河切出来的荒凉丘陵，被叫"月球表面"；沿途能找到活了上千年的百岁兰，叶片像被撕开的皮带。</p>
+        <p style="font-size:12.5px;color:var(--meta)">未排原因：要自己开四驱进河谷，D6 是特意留白的休息日。</p>
+      </div>
+    </label>
+  </div>
+
+  <div class="un">
+    <label>
+      <input type="checkbox" data-name="Daan Viljoen 野生动物园" data-dist="距 D1/D2 温得和克锚点约 25 km" data-time="3 小时" data-map="https://www.google.com/maps/search/?api=1&query=Daan%20Viljoen%20Game%20Park">
+      <div class="body">
+        <h4>Daan Viljoen 野生动物园</h4>
+        <p class="d">距温得和克约 25 km｜建议 3 小时｜无猛兽，可步行</p>
+        <p>离首都最近的野生动物园，长颈鹿、剑羚、白犀都在，因为没有大型猛兽所以允许徒步——半天就能补上"没去埃托沙"的遗憾。</p>
+        <p style="font-size:12.5px;color:var(--meta)">未排原因：D1 落地要休息，D2 一早就得往南走。</p>
+      </div>
+    </label>
+  </div>
+
+  <div class="un">
+    <label>
+      <input type="checkbox" data-name="罗本岛 Robben Island" data-dist="距 D8 开普敦锚点约 10 km（V&amp;A 渡轮）" data-time="3.5 小时（含往返船）" data-map="https://www.google.com/maps/search/?api=1&query=Robben%20Island%20Museum%20Cape%20Town">
+      <div class="body">
+        <h4>罗本岛 · Robben Island</h4>
+        <p class="d">距 D8 锚点约 10 km（V&amp;A 出发）｜建议 3.5 小时｜需提前订船票</p>
+        <p>曼德拉被关押 18 年的地方，导览员多是当年的政治犯本人——这是开普敦最重的一个小时。</p>
+        <p style="font-size:12.5px;color:var(--meta)">未排原因：渡轮常因大风停航，且要占掉半天，D8 已经排了桌山。</p>
+      </div>
+    </label>
+  </div>
+
+  <div class="un">
+    <label>
+      <input type="checkbox" data-name="柯斯滕博斯国家植物园 Kirstenbosch" data-dist="距 D8 开普敦锚点约 12 km" data-time="2 小时" data-map="https://www.google.com/maps/search/?api=1&query=Kirstenbosch%20National%20Botanical%20Garden">
+      <div class="body">
+        <h4>柯斯滕博斯国家植物园 · Kirstenbosch</h4>
+        <p class="d">距 D8 锚点约 12 km｜建议 2 小时｜门票另计</p>
+        <p>桌山南坡的植物园，全世界只有这里能看全南非的 fynbos 植被；树冠栈道（Boomslang）架在树顶上。</p>
+        <p style="font-size:12.5px;color:var(--meta)">未排原因：2/14 上午只有一段时间，选了离机场更顺、更有"南非身份"的大康斯坦夏。</p>
+      </div>
+    </label>
+  </div>
+
+  <div class="un">
+    <label>
+      <input type="checkbox" data-name="狮头山日落徒步 Lion's Head" data-dist="距 D8 开普敦锚点约 3 km" data-time="2.5 小时（往返）" data-map="https://www.google.com/maps/search/?api=1&query=Lion%27s%20Head%20Cape%20Town">
+      <div class="body">
+        <h4>狮头山日落徒步 · Lion's Head</h4>
+        <p class="d">距 D8 锚点约 3 km｜建议 2.5 小时｜日落前 2 小时起登</p>
+        <p>开普敦最好的一段短线：铁梯、锁链、360° 山顶，看太阳掉进大西洋，桌山在你左手边。</p>
+        <p style="font-size:12.5px;color:var(--meta)">未排原因：和桌山同一天，体力和时间都打架；日落下山要带头灯。</p>
+      </div>
+    </label>
+  </div>
+
+  <div class="un">
+    <label>
+      <input type="checkbox" data-name="第六区博物馆 District Six Museum" data-dist="距 D8 开普敦锚点约 1 km" data-time="1 小时" data-map="https://www.google.com/maps/search/?api=1&query=District%20Six%20Museum%20Cape%20Town">
+      <div class="body">
+        <h4>第六区博物馆 · District Six Museum</h4>
+        <p class="d">距 D8 锚点约 1 km｜建议 1 小时｜门票约 R50</p>
+        <p>种族隔离时期被整片铲平的社区，地板上是居民亲手写回去的街名——比任何解说牌都狠。</p>
+        <p style="font-size:12.5px;color:var(--meta)">未排原因：D8 下午的博物馆二选一，选了南非博物馆（自然史 + 岩画）。</p>
+      </div>
+    </label>
+  </div>
+
+  <div class="gen">
+    <div style="font-size:14px;color:var(--ink);font-weight:700">勾好了？生成调整请求</div>
+    <p style="margin:5px 0 0;font-size:13px;color:#4c5f5d">
+      点下面的按钮，把勾选的景点写进一段结构化文字；复制后粘给任何 AI，即可重排这 11 天。
+    </p>
+    <textarea id="genOut" readonly placeholder="勾选上方景点后，点「生成调整请求」……"></textarea>
+    <div class="row">
+      <button class="copy" onclick="buildReq()">生成调整请求</button>
+      <button class="copy ghost" onclick="copyReq()">复制</button>
+      <span id="copyTip" style="font-size:12.5px;color:var(--meta)"></span>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="wrap">
+  <p>
+    本手册基于 2026 年 12 月查询的公开资料整理：纳米比亚环境旅游部 2026/27 门票价目（有效期至 2027-03-31）、
+    南非 SANParks 2026-11-01 起票价、桌山缆车 2026/27 票价、Airlink 与南非航空时刻表。<br>
+    价格、开放时间与评分会变，出行前请以官方与门店实时公示为准。配图来源：Pexels（License 可商用）。
+  </p>
+</footer>
+
+<script>
+/* ---------- 顶部导航高亮 ---------- */
+(function(){
+  var links = [].slice.call(document.querySelectorAll('.nav a'));
+  var secs = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function sync(){
+    var y = window.scrollY + 120, idx = 0;
+    secs.forEach(function(s,i){ if(s && s.offsetTop <= y) idx = i; });
+    links.forEach(function(a,i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', sync, {passive:true});
+  sync();
+})();
+
+/* ---------- 导航深链模块（整段内联，无依赖）---------- */
+var NAV_REGION = 'international';
+var NAV_UA = (navigator.userAgent || '').toLowerCase();
+var NAV_IN_WEBVIEW = /micromessenger|xhs|xhsdiscover|discover\/|tiktok|aweme|weibo|qq\/|qqbrowser|alipayclient|dingtalk|lark|feishu|ucbrowser|baiduboxapp|toutiao|newsarticle/.test(NAV_UA);
+var NAV_IS_IOS = /ipad|iphone|ipod/.test(NAV_UA);
+var NAV_IS_MOBILE = /android|iphone|ipad|ipod|mobile/.test(NAV_UA);
+
+function navApple(n, la, ln) { return 'https://maps.apple.com/?q=' + encodeURIComponent(n) + '&ll=' + la + ',' + ln; }
+function navGoogleApp(n) { return 'comgooglemaps://?q=' + encodeURIComponent(n); }
+function navGoogleWeb(n) { return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(n); }
+
+var NAV_PROVIDERS = {
+  google: { label: 'Google 地图', app: function (n) { return navGoogleApp(n); }, web: function (n) { return navGoogleWeb(n); } },
+  apple:  { label: '苹果地图',    app: null,                                  web: navApple }
+};
+var NAV_CHAIN = ['google', 'apple'];
+
+function navTryScheme(url, timeout) {
+  return new Promise(function (resolve) {
+    var settled = false;
+    function onHide() { if (!settled) { settled = true; cleanup(); resolve(true); } }
+    function cleanup() {
+      document.removeEventListener('visibilitychange', onHide);
+      window.removeEventListener('pagehide', onHide);
+    }
+    document.addEventListener('visibilitychange', onHide);
+    window.addEventListener('pagehide', onHide);
+    window.location.href = url;
+    setTimeout(function () { if (!settled) { settled = true; cleanup(); resolve(false); } }, timeout || 1800);
+  });
+}
+
+function openVenueNav(name, lat, lng, webLink) {
+  if (!lat || !lng) { window.open(webLink || navGoogleWeb(name)); return; }
+  var first = NAV_PROVIDERS[NAV_CHAIN[0]];
+  if (NAV_IN_WEBVIEW || !NAV_IS_MOBILE) { window.open(first.web(name)); return; }
+  (function step(i) {
+    if (i >= NAV_CHAIN.length) { window.open(first.web(name)); return; }
+    var p = NAV_PROVIDERS[NAV_CHAIN[i]];
+    if (!p.app) { window.open(p.web(name, lat, lng)); return; }
+    navTryScheme(p.app(name)).then(function (opened) { if (!opened) step(i + 1); });
+  })(0);
+}
+
+/* ---------- 第 7 模块：勾选 → 生成调整请求 ---------- */
+(function(){
+  var boxes = [].slice.call(document.querySelectorAll('.un input[type=checkbox]'));
+  boxes.forEach(function(b){
+    b.addEventListener('change', function(){
+      b.closest('.un').classList.toggle('sel', b.checked);
+    });
+  });
+})();
+
+function buildReq(){
+  var picked = [].slice.call(document.querySelectorAll('.un input[type=checkbox]:checked'));
+  var out = document.getElementById('genOut');
+  var tip = document.getElementById('copyTip');
+  if (!picked.length) {
+    out.value = '还没有勾选任何景点。先在上面的卡片里勾几处，再点这个按钮。';
+    tip.textContent = '';
+    return;
+  }
+  var list = picked.map(function(b, i){
+    return (i + 1) + '. ' + b.dataset.name +
+      '｜' + b.dataset.dist +
+      '｜建议时长 ' + b.dataset.time +
+      '｜地图 ' + b.dataset.map;
+  }).join('\n');
+
+  out.value =
+'【行程调整请求】\n' +
+'来源：《纳米比亚环线 ＋ 开普敦 · 11 日旅行手册（2027 春节）》第 7 模块\n' +
+'\n' +
+'目的地：纳米比亚（温得和克—塞斯瑞姆—斯瓦科普蒙德—鲸湾港）＋ 南非开普敦\n' +
+'天数：11 天 10 晚，2027-02-05 至 2027-02-15；2 人；无老人小孩；节奏偏慢，每天 1—2 个主锚点，午后留休息。\n' +
+'固定航班（不可改动）：2/5 08:25 抵约堡，11:40 SA074 转温得和克；2/11 13:50 4Z342 鲸湾港→开普敦；2/14 傍晚开普敦→约堡；2/15 09:50 约堡→北京。\n' +
+'\n' +
+'当前每日主题：\n' +
+'D1 2/5 北京→约堡→温得和克（落地休整、市区步行）\n' +
+'D2 2/6 温得和克→塞斯瑞姆（360 km 转场，途经 Solitaire）\n' +
+'D3 2/7 苏丝斯黎日出：死谷 Deadvlei、Big Daddy、45 号沙丘、塞斯瑞姆峡谷\n' +
+'D4 2/8 塞斯瑞姆→斯瓦科普蒙德（350 km，经 Kuiseb 峡谷、南回归线）\n' +
+'D5 2/9 三明治湾 4×4 半日团（08:30—12:30）\n' +
+'D6 2/10 斯瓦科普蒙德留白日（沙漠小动物半日可选）\n' +
+'D7 2/11 斯瓦科普蒙德→鲸湾泻湖→飞开普敦\n' +
+'D8 2/12 桌山缆车 + Bo-Kaap + 市区博物馆\n' +
+'D9 2/13 开普半岛一日（Kalk Bay、Boulders 企鹅、好望角、Chapman\u2019s Peak）\n' +
+'D10 2/14 大康斯坦夏酒庄→飞约堡，宿机场酒店\n' +
+'D11 2/15 约堡 09:50 飞北京\n' +
+'\n' +
+'请在下列勾选的未安排景点中做取舍并安排进对应日期：\n' +
+list + '\n' +
+'\n' +
+'要求：\n' +
+'1. 保持 11 天 10 晚的总结构与上述固定航班时刻不变，不要新增或删减天数。\n' +
+'2. 若某天时间不够，请明确写出「可在第 X 天增加一日安排」，或指出应当压缩/放弃当天哪个原有景点；不要静默删除已有内容。\n' +
+'3. 保留"每天 1—2 个主锚点、午后留休息"的节奏，不要把一个下午塞满三个点。\n' +
+'4. 输出完整的 7 模块 HTML 手册（行程 / 景点 / 体验 / 餐饮住宿 / 购物 / 当地贴士 / 未安排的景点清单），沿用同一套版式与蓝绿色系。\n' +
+'5. 纳米比亚 2 月为雨季但本线路少雨，仅苏丝斯黎午后高温（可达 40 ℃），排程时请保证死谷在日出后 1 小时内到达。';
+
+  out.focus();
+  out.select();
+  tip.textContent = '已生成，可直接复制';
+}
+
+function copyReq(){
+  var out = document.getElementById('genOut');
+  var tip = document.getElementById('copyTip');
+  if (!out.value.trim()) { buildReq(); }
+  out.focus(); out.select();
+  var ok = false;
+  try { ok = document.execCommand('copy'); } catch(e) { ok = false; }
+  if (!ok && navigator.clipboard) {
+    navigator.clipboard.writeText(out.value).then(function(){ tip.textContent = '已复制'; },
+      function(){ tip.textContent = '请手动全选复制'; });
+    return;
+  }
+  tip.textContent = ok ? '已复制到剪贴板' : '请手动全选复制';
+}
+</script>
+</body>
+</html>
